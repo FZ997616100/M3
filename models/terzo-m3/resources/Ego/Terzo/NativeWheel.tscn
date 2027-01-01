@@ -1,0 +1,19 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://Ego/Terzo/NativeWheel.gd" type="Script" id=1]
+[ext_resource path="res://Ego/Terzo/NativeTire_RF.mesh" type="ArrayMesh" id=2]
+[ext_resource path="res://Ego/Terzo/NativeRim_RF.mesh" type="ArrayMesh" id=3]
+[ext_resource path="res://Ego/Terzo/NativeRim_RR.mesh" type="ArrayMesh" id=4]
+
+[node name="Spatial" type="Spatial"]
+script = ExtResource( 1 )
+
+[node name="Wheel" type="MeshInstance" parent="."]
+mesh = ExtResource( 2 )
+
+[node name="HubFront" type="MeshInstance" parent="."]
+mesh = ExtResource( 3 )
+
+[node name="HubRear" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 4 )

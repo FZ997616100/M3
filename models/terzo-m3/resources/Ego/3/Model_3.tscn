@@ -1,4 +1,4 @@
-[gd_scene load_steps=77 format=2]
+[gd_scene load_steps=49 format=2]
 
 [ext_resource path="res://Ego/3/Objects/Headlights_Projections.obj" type="ArrayMesh" id=22]
 [ext_resource path="res://Ego/3/Objects/Stoplights_Projections.obj" type="ArrayMesh" id=39]
@@ -15,6 +15,19 @@
 [ext_resource path="res://misc_geom/Plate_Viewport.tscn" type="PackedScene" id=99]
 [ext_resource path="res://scripts/ChargePortLED.gd" type="Script" id=101]
 [ext_resource path="res://Ego/3/Chargeport.material" type="Material" id=102]
+[ext_resource path="res://Ego/3/Objects/Floor.obj" type="ArrayMesh" id=26]
+[ext_resource path="res://Ego/3/Ground_Plane.material" type="Material" id=54]
+[ext_resource path="res://Ego/Terzo/Empty.tres" type="ArrayMesh" id=236]
+[ext_resource path="res://Ego/Terzo/EmptyBrake.tscn" type="PackedScene" id=237]
+[ext_resource path="res://Ego/Terzo/TerzoWithoutShell.tscn" type="PackedScene" id=238]
+[ext_resource path="res://Ego/Terzo/TerzoDoorL.scn" type="PackedScene" id=239]
+[ext_resource path="res://Ego/Terzo/TerzoDoorR.scn" type="PackedScene" id=240]
+[ext_resource path="res://Ego/Terzo/TerzoBrake.scn" type="PackedScene" id=241]
+[ext_resource path="res://Ego/Terzo/TerzoTurnSignals.scn" type="PackedScene" id=242]
+[ext_resource path="res://Ego/Terzo/TerzoReverseLights.scn" type="PackedScene" id=243]
+[ext_resource path="res://Ego/Terzo/TerzoWing.scn" type="PackedScene" id=244]
+[ext_resource path="res://Ego/Terzo/TerzoTrunk.scn" type="PackedScene" id=245]
+[ext_resource path="res://Ego/Terzo/TerzoBodyMesh.mesh" type="ArrayMesh" id=246]
 
 [sub_resource type="BoxShape" id=3]
 extents = Vector3( 0.534, 0.04, 0.708 )
@@ -223,25 +236,13 @@ tracks/0/keys = {
 [sub_resource type="BoxShape" id=22]
 extents = Vector3( 0.2, 0.2, 0.1 )
 
-[ext_resource path="res://Ego/Terzo/Empty.tres" type="ArrayMesh" id=236]
-[ext_resource path="res://Ego/Terzo/EmptyBrake.tscn" type="PackedScene" id=237]
-[ext_resource path="res://Ego/Terzo/TerzoVisual.scn" type="PackedScene" id=238]
-[ext_resource path="res://Ego/Terzo/TerzoDoorL.scn" type="PackedScene" id=239]
-[ext_resource path="res://Ego/Terzo/TerzoDoorR.scn" type="PackedScene" id=240]
-[ext_resource path="res://Ego/Terzo/TerzoBrake.scn" type="PackedScene" id=241]
-[ext_resource path="res://Ego/Terzo/TerzoTurnSignals.scn" type="PackedScene" id=242]
-[ext_resource path="res://Ego/Terzo/TerzoReverseLights.scn" type="PackedScene" id=243]
-[ext_resource path="res://Ego/Terzo/TerzoWing.scn" type="PackedScene" id=244]
-[ext_resource path="res://Ego/Terzo/TerzoTrunk.scn" type="PackedScene" id=245]
-[ext_resource path="res://Ego/Terzo/StudioOverride.gd" type="Script" id=900]
-
 [node name="ROOT" type="Spatial"]
 transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0 )
 script = ExtResource( 58 )
 has_perf_brakes = true
 has_us_plate = true
-wheel_model_path_override = "res://Ego/Terzo/EmptyWheel.tscn"
-wheel_type = 5
+wheel_model_path_override = "res://Ego/Terzo/NativeWheel.tscn"
+wheel_type = 3
 max_skin_alpha = 0.454
 charge_cap_right_original_path = NodePath("Charge_Cap_Right")
 charge_cap_right_global_path = NodePath("Charge_Cap_Right_GLOBAL")
@@ -344,15 +345,16 @@ reverse_lights_global_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/
 [node name="Body" type="Spatial" parent="."]
 
 [node name="BodyMesh" type="MeshInstance" parent="Body"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
-mesh = ExtResource( 236 )
+transform = Transform( -3.236e-08, 0, -0.301631748676, 0, 0.301631748676, 0, 0.301631748676, 0, -3.236e-08, 0.068075962365, 0.489494234324, -0.036632299423 )
+mesh = ExtResource( 246 )
 
 [node name="DRL" type="MeshInstance" parent="."]
 visible = false
 mesh = ExtResource( 236 )
 
 [node name="Floor" type="MeshInstance" parent="."]
-mesh = ExtResource( 236 )
+mesh = ExtResource( 26 )
+material/0 = ExtResource( 54 )
 
 [node name="Fog_Lights_Front" type="MeshInstance" parent="."]
 visible = false
@@ -984,6 +986,3 @@ mesh = ExtResource( 236 )
 [node name="LamboDoorL" parent="." instance=ExtResource( 239 )]
 [node name="LamboDoorR" parent="." instance=ExtResource( 240 )]
 [node name="TerzoBrake" parent="Brake_Lights_Center" instance=ExtResource( 241 )]
-
-[node name="StudioOverride" type="Node" parent="."]
-script = ExtResource( 900 )
