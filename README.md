@@ -4,9 +4,9 @@ Ferrari SF90 XX v0.11。前门使用原生动画；自定义灯光联动覆盖�
 
 此分支提供一个 Intel Atom / MCU2 版本，当前版本为 `0.11-m3.2`。
 
-在 MCU2-Model-Manager 添加订阅时，输入完整地址 `https://github.com/FZ997616100/MCU2_Model3_Six@sf90xx-m3-v011`。
+在 MCU2-Model-Manager 添加订阅时，输入完整地址 `https://github.com/FZ997616100/M3@8`。
 
-另见[全部 8 个版本](https://github.com/FZ997616100/MCU2_Model3_Six/tree/main)。
+另见[全部 8 个版本](https://github.com/FZ997616100/M3/tree/main)。
 
 ## 模型署名与来源
 
