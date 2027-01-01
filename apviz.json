@@ -4,10 +4,10 @@
   {
    "id": "terzo-m3",
    "name": "Lamborghini Terzo Millennio · Model 3",
-   "version": "2.4-m3.3-test1",
+   "version": "2.4-m3.3-test2",
    "author": "SDC PERFORMANCE™ / old-Y 适配",
-   "description": "Terzo Model 3 原生挂接测试版。使用原车身、前后轮与原有灯光联动，剪刀门保持关闭。",
-   "changes": "按可用上游接入真实车身、地面和四轮，移除会改写整车视口的环境脚本。",
+   "description": "Terzo Model 3 原生挂接测试版。支持左右前剪刀门可视动画、前后轮和原有灯光联动。",
+   "changes": "将左右剪刀门接入原厂前门动画，沿车身接缝设置铰链，保留已验证的车身和四轮挂接。",
    "root": "models/terzo-m3/resources",
    "pictures": "models/terzo-m3/preview",
    "requires": {
@@ -21,8 +21,8 @@
    "files": [
     {
      "path": "Ego/3/Model_3.tscn",
-     "size": 40950,
-     "sha256": "fac1d0b4243175f00eb847e30e32869ae95c47aa8657beb31b823a29b6ab146c"
+     "size": 42008,
+     "sha256": "50ef7d6e2b875103d9ecb24d0c63e0c496d0d0cbab17126dc06fc30bbca01376"
     },
     {
      "path": "Ego/Terzo/BASE.material",
@@ -861,7 +861,7 @@
      }
     ]
    },
-   "download_size": 8531109
+   "download_size": 8531235
   }
  ]
 }

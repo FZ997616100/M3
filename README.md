@@ -2,7 +2,7 @@
 
 Lamborghini Terzo Millennio。保留灯光、尾翼和尾厢场景，剪刀门保持关闭。
 
-此分支提供一个 Intel Atom / MCU2 版本，当前版本为 `2.4-m3.3-test1`。
+此分支提供一个 Intel Atom / MCU2 版本，当前版本为 `2.4-m3.3-test2`。
 
 在 MCU2-Model-Manager 添加订阅时，输入完整地址 `https://github.com/FZ997616100/M3@6t`。
 
@@ -21,3 +21,5 @@ Lamborghini Terzo Millennio。保留灯光、尾翼和尾厢场景，剪刀门�
 ## 兼容性试用
 
 该分支把原有车身和四轮接到 Model 3 的原厂节点，恢复原厂地面并移除全视口灯光覆盖。已在官方 Godot 3.2.2 GLES2 中以占位原厂依赖完成整车出帧验证。原厂包实装和车机切换仍待验证。
+
+左右前门由原厂前门动画播放器驱动。基于 Terzo 门缝设置铰链，保留原始闭合位置。仅改变模型显示。

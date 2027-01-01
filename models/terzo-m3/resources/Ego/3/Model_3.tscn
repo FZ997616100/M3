@@ -73,7 +73,19 @@ tracks/0/keys = {
 "values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, -50 ) ]
 }
 [sub_resource type="Animation" id=10]
-length = 0.01
+length = 1.5
+tracks/0/type = "value"
+tracks/0/path = NodePath("LamboDoorL:rotation_degrees")
+tracks/0/interp = 2
+tracks/0/loop_wrap = false
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.75, 1.5 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, -7, -30 ), Vector3( 0, -11, -63 ) ]
+}
 [sub_resource type="Animation" id=11]
 tracks/0/type = "value"
 tracks/0/path = NodePath("Door_LF_Spatial/Door_LF_Mirror_Spatial:rotation_degrees")
@@ -91,7 +103,19 @@ tracks/0/keys = {
 [sub_resource type="Animation" id=12]
 length = 0.01
 [sub_resource type="Animation" id=13]
-length = 0.01
+length = 1.5
+tracks/0/type = "value"
+tracks/0/path = NodePath("LamboDoorR:rotation_degrees")
+tracks/0/interp = 2
+tracks/0/loop_wrap = false
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.75, 1.5 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 7, -30 ), Vector3( 0, 11, -63 ) ]
+}
 [sub_resource type="Animation" id=14]
 tracks/0/type = "value"
 tracks/0/path = NodePath("Door_RF_Spatial/Door_RF_Mirror_Spatial:rotation_degrees")
@@ -983,6 +1007,14 @@ mesh = ExtResource( 236 )
 
 [node name="AstonVisual" parent="." instance=ExtResource( 238 )]
 
-[node name="LamboDoorL" parent="." instance=ExtResource( 239 )]
-[node name="LamboDoorR" parent="." instance=ExtResource( 240 )]
+[node name="LamboDoorL" type="Spatial" parent="."]
+translation = Vector3( 1.06, 0.62, -0.719 )
+
+[node name="DoorGeometry" parent="LamboDoorL" instance=ExtResource( 239 )]
+translation = Vector3( 0.08576, 0.368794, 0.181418 )
+[node name="LamboDoorR" type="Spatial" parent="."]
+translation = Vector3( 1.06, 0.62, 0.735 )
+
+[node name="DoorGeometry" parent="LamboDoorR" instance=ExtResource( 240 )]
+translation = Vector3( 0.08576, 0.368794, -0.179933 )
 [node name="TerzoBrake" parent="Brake_Lights_Center" instance=ExtResource( 241 )]
