@@ -4,9 +4,9 @@ Lamborghini Terzo Millennio。保留灯光、尾翼和尾厢场景，剪刀门�
 
 此分支提供一个 Intel Atom / MCU2 版本，当前版本为 `2.4-m3.2`。
 
-在 MCU2-Model-Manager 添加订阅时，输入完整地址 `https://github.com/FZ997616100/MCU2_Model3_Six@terzo-m3`。
+在 MCU2-Model-Manager 添加订阅时，输入完整地址 `https://github.com/FZ997616100/M3@6`。
 
-另见[全部 8 个版本](https://github.com/FZ997616100/MCU2_Model3_Six/tree/main)。
+另见[全部 8 个版本](https://github.com/FZ997616100/M3/tree/main)。
 
 ## 模型署名与来源
 
