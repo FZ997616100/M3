@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=2]
+[gd_scene load_steps=8 format=2]
 
 [ext_resource path="res://Ego/Terzo/NativeWheel.gd" type="Script" id=1]
 [ext_resource path="res://Ego/Terzo/NativeTire_RF.mesh" type="ArrayMesh" id=2]
@@ -10,8 +10,13 @@
 flags_unshaded = true
 albedo_color = Color( 1, 0.451327, 0, 1 )
 
+[sub_resource type="SpatialMaterial" id=2]
+flags_unshaded = true
+albedo_color = Color( 1, 0.66, 0.09, 1 )
+
 [node name="Spatial" type="Spatial"]
 script = ExtResource( 1 )
+turn_flash_material = SubResource( 2 )
 
 [node name="Wheel" type="MeshInstance" parent="."]
 mesh = ExtResource( 2 )

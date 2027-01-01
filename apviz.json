@@ -4,10 +4,10 @@
   {
    "id": "terzo-m3",
    "name": "Lamborghini Terzo Millennio · Model 3",
-   "version": "2.4-m3.3-test4",
+   "version": "2.4-m3.3-test5",
    "author": "SDC PERFORMANCE™ / old-Y 适配",
-   "description": "Lamborghini Terzo Model 3 适配版。深灰车身、原版橙色轮圈，剪刀门保持关闭。",
-   "changes": "为泛白的车机画面调整车漆着色，恢复上游原版四轮橙色发光件。",
+   "description": "Lamborghini Terzo Model 3 适配版。深灰车身、深色玻璃和橙色轮圈，剪刀门保持关闭。",
+   "changes": "分别限制车漆、玻璃边框和轮辐反光，取消重复渲染的静态轮圈灯片。",
    "root": "models/terzo-m3/resources",
    "pictures": "models/terzo-m3/preview",
    "requires": {
@@ -21,8 +21,8 @@
    "files": [
     {
      "path": "Ego/3/Model_3.tscn",
-     "size": 41079,
-     "sha256": "2eb5be8b603e173da043541ee660dcd8aa59eea39f2b1c5c2fd8d3a6cd988c35"
+     "size": 40923,
+     "sha256": "64b29ac9a9e4d992b4ea6d0c64cdc2af230ced8422ab6df6a4a2fd9ee844b386"
     },
     {
      "path": "Ego/Terzo/BASE.material",
@@ -36,8 +36,8 @@
     },
     {
      "path": "Ego/Terzo/Blanck.material",
-     "size": 1691,
-     "sha256": "82336bb4917833bf6df4683962918f4c0ffdef50c05dc35e4d216eeb3e1e208d"
+     "size": 1371,
+     "sha256": "d95fe959f198b5f1d96233002c3f9c348d5280189687e558bfccdc476cead7b5"
     },
     {
      "path": "Ego/Terzo/BrakeRed.material",
@@ -46,8 +46,8 @@
     },
     {
      "path": "Ego/Terzo/CARBONE.material",
-     "size": 1694,
-     "sha256": "67d60d91f46e959900965e577b0af65e3c4702e3bae88046971c66794ef94a85"
+     "size": 1374,
+     "sha256": "be4fe25792fb3e647031e9a1c7897d0ca9624171ee55f3a92472e92f0d5067e6"
     },
     {
      "path": "Ego/Terzo/Carosserie.material",
@@ -76,8 +76,8 @@
     },
     {
      "path": "Ego/Terzo/GraphitePaint.shader",
-     "size": 408,
-     "sha256": "ce9f9ff2741004b350b41c7aa2328328bd7a9eec4302c60e30a4d26056493c31"
+     "size": 513,
+     "sha256": "a89b40fee08002f8c178e479d3e86e03cbd1ee5e8b0ddf2667271ce9f0b1f411"
     },
     {
      "path": "Ego/Terzo/Hidden.tres",
@@ -86,13 +86,13 @@
     },
     {
      "path": "Ego/Terzo/Jantes.material",
-     "size": 1612,
-     "sha256": "475b5e6c5cdc1705731956bb44f04b4b08481a3d017d7907befe613e784b3b7d"
+     "size": 449,
+     "sha256": "80725550063dd658a4781ba01b951a32cdcadd8ae802fa93d520b56d8cd4de6b"
     },
     {
      "path": "Ego/Terzo/Jantes_I.material",
-     "size": 1616,
-     "sha256": "0170818c433128678f0b7c822de7af4c5cc5575977c41d44174ba1a58d4accce"
+     "size": 449,
+     "sha256": "efc15e4ace7ab662406e556067870ac82a623d69f379e5400851b8b339f7b4f5"
     },
     {
      "path": "Ego/Terzo/Lumire_Orange.material",
@@ -111,8 +111,8 @@
     },
     {
      "path": "Ego/Terzo/Material_001.material",
-     "size": 1624,
-     "sha256": "918d476154e2ca60317b3233799dc323beb470732b74dceb430f9fc1c1249af4"
+     "size": 449,
+     "sha256": "1376c1e9d4e3d6c4f3677c00882f9fdbdb50d594077cf2b58033e35baa34df29"
     },
     {
      "path": "Ego/Terzo/Material_002.material",
@@ -276,13 +276,13 @@
     },
     {
      "path": "Ego/Terzo/NativeWheel.gd",
-     "size": 1796,
-     "sha256": "270fdfec59c3a1c56bc06013ad0c612bff2b0a97111ac8462d8d34b84e2fb955"
+     "size": 2627,
+     "sha256": "b0e20c6d8df7cb96f29389d80c34454598e5dc422eebd27f9c74cf537e057765"
     },
     {
      "path": "Ego/Terzo/NativeWheel.tscn",
-     "size": 1345,
-     "sha256": "3cb0567c5be6dd15aec8a3f4f5844b55126031bca7cebb8cc8559e78fc66c573"
+     "size": 1491,
+     "sha256": "3419352e871f444ff52472ac6e77a7db0d6464f77bd606d747d40e4ec79af972"
     },
     {
      "path": "Ego/Terzo/NativeWheelAccent.mesh",
@@ -360,14 +360,19 @@
      "sha256": "c0729c8e777b13ca456bfe03a3c576ce215e745e98ac2c2b76dc78e6b723055e"
     },
     {
+     "path": "Ego/Terzo/TintedGlass.shader",
+     "size": 339,
+     "sha256": "4be1520df739c419d4ccb44ae34d43683d9156b41feecd653116aca9045a6a98"
+    },
+    {
      "path": "Ego/Terzo/Tire.material",
-     "size": 1684,
-     "sha256": "a15fdfe15ba9ebadca3290e0043cccc871f98cfae7effed5f6b244547fc63d18"
+     "size": 1364,
+     "sha256": "1caf273b022ec67bec6e2218c4d6cb5f1c1498b261f3ba2d3d114ed19528ec23"
     },
     {
      "path": "Ego/Terzo/Tire_001.material",
-     "size": 1668,
-     "sha256": "a4e8e052845fc6036fe569fb238c0db20609728a4d412497c1c30041a480b096"
+     "size": 1372,
+     "sha256": "3408fe65d3485848338d3649b9062ec48c9708a4e6a95f7ddc6e9a36903ee9cb"
     },
     {
      "path": "Ego/Terzo/Vert.material",
@@ -376,8 +381,8 @@
     },
     {
      "path": "Ego/Terzo/Vitres.material",
-     "size": 1636,
-     "sha256": "ea5c7e98167e4d064bf3ea88482fb2a1f275064d677874c99d8936d0537a0691"
+     "size": 348,
+     "sha256": "7e84ea386d19e7d6b58277ff557941ad498db51a8382aa6bd828d04da4e79a4f"
     },
     {
      "path": "Ego/Terzo/Volant_003.material",
@@ -391,13 +396,13 @@
     },
     {
      "path": "Ego/Terzo/material.material",
-     "size": 1616,
-     "sha256": "e10d198c771eb8dda4dbd70b0cae99bfc2c1df57636a55a8e51687dafae3fa4f"
+     "size": 449,
+     "sha256": "fb3a0482971c7984c66f1de71ded91b4eb32b83279cbe574e67964385ec5ec28"
     },
     {
      "path": "Ego/Terzo/material_0.material",
-     "size": 1620,
-     "sha256": "517b5bf8624d5c31700d62d528c8813c46e58ceb13f7b054192ce287b7bb1513"
+     "size": 449,
+     "sha256": "d602ee976a94dcac63c552b1523d4f09d8823b4619a457db70018e73ec451c20"
     },
     {
      "path": "Ego/Terzo/reverse_off_Lumire_blanche.material",
@@ -871,7 +876,7 @@
      }
     ]
    },
-   "download_size": 8489171
+   "download_size": 8486535
   }
  ]
 }

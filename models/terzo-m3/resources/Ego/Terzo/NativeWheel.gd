@@ -1,5 +1,7 @@
 extends Spatial
 
+export(Material) var turn_flash_material
+
 const TIRE = {
     "LF": preload("res://Ego/Terzo/NativeTire_LF.mesh"),
     "LR": preload("res://Ego/Terzo/NativeTire_LR.mesh"),
@@ -21,6 +23,11 @@ const ORANGE_INSERT = {
     "RR": Transform(Vector3(0, 0, 0.40911460), Vector3(0, 0.30816717, 0), Vector3(-0.30816717, 0, 0), Vector3(0.07142472, -0.03247398, 0.64496408)),
 }
 
+var orange_accent: MeshInstance
+var base_accent_material: Material
+var left_turn_signal: VisualInstance
+var right_turn_signal: VisualInstance
+
 func _ready():
     var socket = get_parent()
     if socket == null:
@@ -33,9 +40,20 @@ func _ready():
         var hub = $HubRear if rear else $HubFront
         hub.mesh = RIM[corner]
         hub.get_node("Rim").mesh = RIM[corner]
-        var accent = hub.get_node("OrangeAccent")
-        accent.transform = ORANGE_INSERT[corner]
-        accent.visible = true
+        orange_accent = hub.get_node("OrangeAccent")
+        orange_accent.transform = ORANGE_INSERT[corner]
+        orange_accent.visible = true
+        base_accent_material = orange_accent.material_override
+        left_turn_signal = socket.get_node_or_null("../../Left_Turn_Signal")
+        right_turn_signal = socket.get_node_or_null("../../Right_Turn_Signal")
         $HubFront.visible = not rear
         $HubRear.visible = rear
         return
+
+func _process(_delta):
+    if orange_accent == null:
+        return
+    var signals_on = (left_turn_signal != null and left_turn_signal.visible) or (right_turn_signal != null and right_turn_signal.visible)
+    var accent_material = turn_flash_material if signals_on else base_accent_material
+    if orange_accent.material_override != accent_material:
+        orange_accent.material_override = accent_material

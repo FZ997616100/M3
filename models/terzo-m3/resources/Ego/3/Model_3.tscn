@@ -1,4 +1,4 @@
-[gd_scene load_steps=49 format=2]
+[gd_scene load_steps=48 format=2]
 
 [ext_resource path="res://Ego/3/Objects/Headlights_Projections.obj" type="ArrayMesh" id=22]
 [ext_resource path="res://Ego/3/Objects/Stoplights_Projections.obj" type="ArrayMesh" id=39]
@@ -23,7 +23,6 @@
 [ext_resource path="res://Ego/Terzo/TerzoDoorL.scn" type="PackedScene" id=239]
 [ext_resource path="res://Ego/Terzo/TerzoDoorR.scn" type="PackedScene" id=240]
 [ext_resource path="res://Ego/Terzo/TerzoBrake.scn" type="PackedScene" id=241]
-[ext_resource path="res://Ego/Terzo/TerzoTurnSignals.scn" type="PackedScene" id=242]
 [ext_resource path="res://Ego/Terzo/TerzoReverseLights.scn" type="PackedScene" id=243]
 [ext_resource path="res://Ego/Terzo/TerzoWing.scn" type="PackedScene" id=244]
 [ext_resource path="res://Ego/Terzo/TerzoTrunk.scn" type="PackedScene" id=245]
@@ -673,8 +672,6 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
 [node name="Trunk_Bracket2" type="MeshInstance" parent="Trunk_Bracket2_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.81, -1.089, 0 )
 mesh = ExtResource( 236 )
-
-[node name="TerzoTurnSignals" parent="." instance=ExtResource( 242 )]
 
 [node name="TerzoReverseLights" parent="." instance=ExtResource( 243 )]
 mode = "reverse"
