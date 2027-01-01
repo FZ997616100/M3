@@ -1,28 +1,28 @@
 shader_type spatial;
 render_mode unshaded, cull_disabled;
 
-float softbox(vec3 ray, vec3 direction, vec2 half_size) {
-    vec3 axis = normalize(cross(direction, vec3(0.0, 0.0, 1.0)));
-    vec3 length_axis = cross(axis, direction);
-    vec2 offset = abs(vec2(dot(ray, axis), dot(ray, length_axis)));
-    vec2 inside = vec2(1.0) - smoothstep(half_size * 0.45, half_size, offset);
-    return inside.x * inside.y * smoothstep(0.3, 0.8, dot(ray, direction));
+float reflection_lobe(vec3 ray, vec3 direction, float falloff) {
+    return pow(max(0.0, dot(ray, direction)), falloff);
 }
 
 void fragment() {
     vec3 view = normalize(VIEW);
     vec3 normal = faceforward(normalize(NORMAL), -view, normalize(NORMAL));
     vec3 reflected = normalize((CAMERA_MATRIX * vec4(reflect(-view, normal), 0.0)).xyz);
-    float overhead = smoothstep(-0.22, 0.95, reflected.y);
+    float overhead = smoothstep(-0.24, 0.94, reflected.y);
     float grazing = pow(1.0 - clamp(dot(normal, view), 0.0, 1.0), 3.0);
 
-    // Keep the car's paint reflections separate from the scene lights.
-    float key = softbox(reflected, normalize(vec3(0.58, 0.74, 0.33)), vec2(0.19, 0.83));
-    float fill = softbox(reflected, normalize(vec3(-0.72, 0.58, -0.36)), vec2(0.23, 0.75));
-    vec3 base = mix(vec3(0.037, 0.041, 0.050), vec3(0.084, 0.083, 0.090), overhead);
-    vec3 reflection = key * vec3(0.31, 0.28, 0.25) + fill * vec3(0.20, 0.22, 0.27);
-    vec3 coat = base + reflection * (0.72 + 0.28 * grazing) + grazing * vec3(0.044, 0.047, 0.052);
-    vec3 finish = min(coat, vec3(0.43));
+    // Approximate the preview's studio reflections on the paint alone.
+    float key = reflection_lobe(reflected, normalize(vec3(0.412, 0.788, 0.458)), 13.0);
+    float fill = reflection_lobe(reflected, normalize(vec3(-0.596, 0.375, -0.710)), 8.0);
+    float rim = reflection_lobe(reflected, normalize(vec3(0.071, 0.574, -0.816)), 18.0);
+    float front_fill = reflection_lobe(reflected, normalize(vec3(0.0, 0.90, -0.44)), 5.0);
+    vec3 base = mix(vec3(0.044, 0.047, 0.054), vec3(0.102, 0.102, 0.109), overhead);
+    vec3 reflected_light = key * vec3(0.207, 0.198, 0.190)
+        + fill * vec3(0.098, 0.107, 0.120) + rim * vec3(0.072, 0.074, 0.080)
+        + front_fill * vec3(0.076, 0.066, 0.055);
+    vec3 highlight = reflected_light / (vec3(1.0) + 1.2 * reflected_light);
+    vec3 finish = base + highlight + grazing * vec3(0.021, 0.024, 0.028);
     vec3 linear = mix(finish / 12.92, pow((finish + vec3(0.055)) / 1.055, vec3(2.4)),
         step(vec3(0.04045), finish));
     ALBEDO = OUTPUT_IS_SRGB ? finish : linear;
