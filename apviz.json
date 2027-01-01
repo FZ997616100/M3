@@ -4,10 +4,10 @@
   {
    "id": "terzo-m3",
    "name": "Lamborghini Terzo Millennio · Model 3",
-   "version": "2.4-m3.3-test3",
+   "version": "2.4-m3.3-test4",
    "author": "SDC PERFORMANCE™ / old-Y 适配",
-   "description": "Terzo Model 3 原生挂接测试版。使用原车身、前后轮与原有灯光联动，剪刀门保持关闭。",
-   "changes": "采用上游的闭门显示方式，保留 Model 3 原生车身、四轮和灯光挂接。",
+   "description": "Lamborghini Terzo Model 3 适配版。深灰车身、原版橙色轮圈，剪刀门保持关闭。",
+   "changes": "为泛白的车机画面调整车漆着色，恢复上游原版四轮橙色发光件。",
    "root": "models/terzo-m3/resources",
    "pictures": "models/terzo-m3/preview",
    "requires": {
@@ -21,8 +21,8 @@
    "files": [
     {
      "path": "Ego/3/Model_3.tscn",
-     "size": 40950,
-     "sha256": "fac1d0b4243175f00eb847e30e32869ae95c47aa8657beb31b823a29b6ab146c"
+     "size": 41079,
+     "sha256": "2eb5be8b603e173da043541ee660dcd8aa59eea39f2b1c5c2fd8d3a6cd988c35"
     },
     {
      "path": "Ego/Terzo/BASE.material",
@@ -51,8 +51,8 @@
     },
     {
      "path": "Ego/Terzo/Carosserie.material",
-     "size": 1620,
-     "sha256": "07e502bf1d4923cbd1e57f48ad4501214ba113c6e7a324043085e01d9d567832"
+     "size": 350,
+     "sha256": "5c1925d6e6d4688622d0a3be0375226b98573308efa1f33b8009c0192b368734"
     },
     {
      "path": "Ego/Terzo/Empty.tres",
@@ -73,6 +73,11 @@
      "path": "Ego/Terzo/Fer_001.material",
      "size": 1614,
      "sha256": "395c0f90fbf8b6dd6cdb141a60fc334112db423cfe25b80ff980805d58dcf6ab"
+    },
+    {
+     "path": "Ego/Terzo/GraphitePaint.shader",
+     "size": 408,
+     "sha256": "ce9f9ff2741004b350b41c7aa2328328bd7a9eec4302c60e30a4d26056493c31"
     },
     {
      "path": "Ego/Terzo/Hidden.tres",
@@ -231,23 +236,23 @@
     },
     {
      "path": "Ego/Terzo/NativeRim_LF.mesh",
-     "size": 101000,
-     "sha256": "0eba1d79f81ac1a4ff7fa21dd5cf95aed9155ce49791de4ea2519b5bd0661761"
+     "size": 77164,
+     "sha256": "7c060452babd7cbfc54ba073f6c8f9f6c624e16abff243341da2ad6c73740410"
     },
     {
      "path": "Ego/Terzo/NativeRim_LR.mesh",
-     "size": 101795,
-     "sha256": "ad6dd1a49e1a6649f9a4d4439c313e0c058a1596b443067e33c8a6d43055cbb6"
+     "size": 77959,
+     "sha256": "88d7b34f9d7bbceebd9eb6b9faa0a5d5106b822d92f0f04257982655118449a1"
     },
     {
      "path": "Ego/Terzo/NativeRim_RF.mesh",
-     "size": 101051,
-     "sha256": "92c53fa1d1d3cc5d9efeb6dabae04e3e32f0014feccd6763f707d4193fc1ccee"
+     "size": 77215,
+     "sha256": "86601d3533147c6ded5dcfef9978b540dfe5808d15db637061ab24eddd4c7f10"
     },
     {
      "path": "Ego/Terzo/NativeRim_RR.mesh",
-     "size": 101459,
-     "sha256": "6c20d75e97e5a6994e1c0cbde64a1d3870e835edf6819ae52ffa5b36a4c3bc0c"
+     "size": 77623,
+     "sha256": "0b7d54380606cb331066b39fbcc5cae0ef19b2fafd909f7351ebd3563ea2a276"
     },
     {
      "path": "Ego/Terzo/NativeTire_LF.mesh",
@@ -271,13 +276,18 @@
     },
     {
      "path": "Ego/Terzo/NativeWheel.gd",
-     "size": 952,
-     "sha256": "d54dd293d2d2430e14f6f2799fbb7d39cf03e64e3e9e77e292de253c564496fa"
+     "size": 1796,
+     "sha256": "270fdfec59c3a1c56bc06013ad0c612bff2b0a97111ac8462d8d34b84e2fb955"
     },
     {
      "path": "Ego/Terzo/NativeWheel.tscn",
-     "size": 654,
-     "sha256": "beda6852c997e5d9251575900673062f8b889021b61431667515e8b42235bb66"
+     "size": 1345,
+     "sha256": "3cb0567c5be6dd15aec8a3f4f5844b55126031bca7cebb8cc8559e78fc66c573"
+    },
+    {
+     "path": "Ego/Terzo/NativeWheelAccent.mesh",
+     "size": 46039,
+     "sha256": "57c58d74f4234c04b33fe1ef23bfd8d6796c094b95667019c7a9062e5bc58212"
     },
     {
      "path": "Ego/Terzo/Orange.material",
@@ -861,7 +871,7 @@
      }
     ]
    },
-   "download_size": 8531109
+   "download_size": 8489171
   }
  ]
 }

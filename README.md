@@ -2,7 +2,7 @@
 
 Lamborghini Terzo Millennio。保留灯光、尾翼和尾厢场景，剪刀门保持关闭。
 
-此分支提供一个 Intel Atom / MCU2 版本，当前版本为 `2.4-m3.3-test3`。
+此分支提供一个 Intel Atom / MCU2 版本，当前版本为 `2.4-m3.3-test4`。
 
 在 MCU2-Model-Manager 添加订阅时，输入完整地址 `https://github.com/FZ997616100/M3@6t`。
 
@@ -16,10 +16,10 @@ Lamborghini Terzo Millennio。保留灯光、尾翼和尾厢场景，剪刀门�
 
 适配资源及预览源自[上游快照](https://github.com/daaaxie758-sys/tesla-apviz-models/tree/0c60b968f5c57cd2801c3e9b80c02f8006871015)，此分支使用合集中的 Model 3 适配资源。订阅目录遵循[上游格式](https://github.com/DooperJ/tesla-apviz-models/blob/main/docs/format.md)。
 
-预览图来自上游。原厂包兼容性、实车渲染和性能待验证。
+订阅卡片保留上游预览图。
 
 ## 兼容性试用
 
-该分支把原有车身和四轮接到 Model 3 的原厂节点，恢复原厂地面并移除全视口灯光覆盖。已在官方 Godot 3.2.2 GLES2 中以占位原厂依赖完成整车出帧验证。原厂包实装和车机切换仍待验证。
+车身、四轮和灯光沿用 Model 3 原厂节点，剪刀门保持关闭。`test3` 已在 MCU2 Model 3 实车上成功切换，充电画面中的车身和轮圈有泛白现象。
 
-剪刀门沿用上游适配版的闭合显示。此版本的模型资源与通过离线出帧测试的 test1 一致。
+`test4` 对车身使用独立的深灰漆面着色，将上游原版橙色装饰网格接回四个轮圈。在 Godot 3.2.2 GLES2 离线验证中，强光和模拟原厂材质覆盖时仍能显示深灰车身和橙色轮圈。新版的车机颜色待实测。
