@@ -1,4 +1,4 @@
-[gd_scene load_steps=48 format=2]
+[gd_scene load_steps=49 format=2]
 
 [ext_resource path="res://Ego/3/Objects/Headlights_Projections.obj" type="ArrayMesh" id=22]
 [ext_resource path="res://Ego/3/Objects/Stoplights_Projections.obj" type="ArrayMesh" id=39]
@@ -27,6 +27,7 @@
 [ext_resource path="res://Ego/Terzo/TerzoWing.scn" type="PackedScene" id=244]
 [ext_resource path="res://Ego/Terzo/TerzoTrunk.scn" type="PackedScene" id=245]
 [ext_resource path="res://Ego/Terzo/TerzoBodyMesh.mesh" type="ArrayMesh" id=246]
+[ext_resource path="res://Ego/Terzo/Carosserie.material" type="Material" id=247]
 
 [sub_resource type="BoxShape" id=3]
 extents = Vector3( 0.534, 0.04, 0.708 )
@@ -350,6 +351,7 @@ cast_shadow = 0
 mesh = ExtResource( 246 )
 
 [node name="TerzoPaintedShell" type="MeshInstance" parent="Body/BodyMesh"]
+material_override = ExtResource( 247 )
 mesh = ExtResource( 246 )
 
 [node name="DRL" type="MeshInstance" parent="."]

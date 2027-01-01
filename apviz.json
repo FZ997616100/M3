@@ -4,10 +4,10 @@
   {
    "id": "terzo-m3",
    "name": "Lamborghini Terzo Millennio · Model 3",
-   "version": "2.4-m3.3-test5",
+   "version": "2.4-m3.3-test6",
    "author": "SDC PERFORMANCE™ / old-Y 适配",
-   "description": "Lamborghini Terzo Model 3 适配版。深灰车身、深色玻璃和橙色轮圈，剪刀门保持关闭。",
-   "changes": "分别限制车漆、玻璃边框和轮辐反光，取消重复渲染的静态轮圈灯片。",
+   "description": "Lamborghini Terzo Model 3 适配版。深石墨色亮面车漆、深色玻璃和橙色轮圈，剪刀门保持关闭。",
+   "changes": "调整车漆底色并增加随视角变化的局部反射。",
    "root": "models/terzo-m3/resources",
    "pictures": "models/terzo-m3/preview",
    "requires": {
@@ -21,8 +21,8 @@
    "files": [
     {
      "path": "Ego/3/Model_3.tscn",
-     "size": 40923,
-     "sha256": "64b29ac9a9e4d992b4ea6d0c64cdc2af230ced8422ab6df6a4a2fd9ee844b386"
+     "size": 41043,
+     "sha256": "dfa250702e3475da5c8434774ab2d10d14e3a958f2c8f7b575b491fe91000959"
     },
     {
      "path": "Ego/Terzo/BASE.material",
@@ -51,8 +51,13 @@
     },
     {
      "path": "Ego/Terzo/Carosserie.material",
-     "size": 350,
-     "sha256": "5c1925d6e6d4688622d0a3be0375226b98573308efa1f33b8009c0192b368734"
+     "size": 351,
+     "sha256": "e99762e6360426b8b83a1d46b2521f61e0c041ac39ad0d3d3105608d774ff1d3"
+    },
+    {
+     "path": "Ego/Terzo/ClearcoatPaint.shader",
+     "size": 1539,
+     "sha256": "e4433bffa9390b6a9af5c594c19f40aa0748a0942854c8f57a8b1f6a1afd8fa1"
     },
     {
      "path": "Ego/Terzo/Empty.tres",
@@ -876,7 +881,7 @@
      }
     ]
    },
-   "download_size": 8486535
+   "download_size": 8487279
   }
  ]
 }
