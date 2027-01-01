@@ -4,7 +4,7 @@
 
 ## 订阅
 
-在 MCU2-Model-Manager 添加 `https://github.com/FZ997616100/MCU2_Model3_Six`。一个源收录全部 8 个版本。管理器下载任一版本时会先取整个仓库归档，再从中提取选中的模型。
+在 MCU2-Model-Manager 添加 `https://github.com/FZ997616100/M3`。一个源收录全部 8 个版本。管理器下载任一版本时会先取整个仓库归档，再从中提取选中的模型。
 
 ## 模型署名与来源
 
