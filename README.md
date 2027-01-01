@@ -4,9 +4,9 @@ GAOFEI Porsche 911 减面版。使用独立前门和轮组，保留原有自定�
 
 此分支提供一个 Intel Atom / MCU2 版本，当前版本为 `0.5-m3.3`。
 
-在 MCU2-Model-Manager 添加订阅时，输入完整地址 `https://github.com/FZ997616100/MCU2_Model3_Six@p911-m3`。
+在 MCU2-Model-Manager 添加订阅时，输入完整地址 `https://github.com/FZ997616100/M3@3`。
 
-另见[全部 8 个版本](https://github.com/FZ997616100/MCU2_Model3_Six/tree/main)。
+另见[全部 8 个版本](https://github.com/FZ997616100/M3/tree/main)。
 
 ## 模型署名与来源
 
