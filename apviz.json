@@ -50,11 +50,6 @@
      "sha256": "e717e1778e7e975aee2014b64d8bdd9f368e843aa2406ca51a7ccd823dac1478"
     },
     {
-     "path": "Ego/Porsche/material_0.material",
-     "size": 1838,
-     "sha256": "da2a29cfbacff03eca9e78946da87036bf9a930e61eb049a3013407d348e21d1"
-    },
-    {
      "path": "Ego/Porsche/Material_002.material",
      "size": 1638,
      "sha256": "eeabf4129ddee4eeb0d4209d3f58cc2ef7230d88e95075d3b0dbf4a062c98056"
@@ -80,61 +75,6 @@
      "sha256": "9a2ca70a80dcce12c252e15305176ad39ce0399d75011216111dfba49eb07e7d"
     },
     {
-     "path": "Ego/Porsche/material_0_0.material",
-     "size": 1614,
-     "sha256": "fb717d86ed1a31804a25177770b71c0f85aad4f597e4b60c32c4a8c47191055a"
-    },
-    {
-     "path": "Ego/Porsche/material_0_1.material",
-     "size": 1626,
-     "sha256": "f787503f6621d0a2fb0d7f8bdc2d438144ae702a8d10b9589f420b80269f6f4e"
-    },
-    {
-     "path": "Ego/Porsche/material_0_10.material",
-     "size": 1592,
-     "sha256": "3cef26c8a31cfa2dde9197a3ccc71173e9e2dfa35152c44a4fec4c04db2964bd"
-    },
-    {
-     "path": "Ego/Porsche/material_0_2.material",
-     "size": 1602,
-     "sha256": "98999736648b06741d6d623e99541b0ffaec5f1451c459a00c52bbdf6399fd7f"
-    },
-    {
-     "path": "Ego/Porsche/material_0_3.material",
-     "size": 1602,
-     "sha256": "5e445191db0b2322cf7ac40c1cfd6912ea1ceba3376f5b80545dc41c87e7bd25"
-    },
-    {
-     "path": "Ego/Porsche/material_0_4.material",
-     "size": 1614,
-     "sha256": "3fff23c5b67237544ee085354dbf751f9d3b5bae1a857b50f2500fe8df1e9ad7"
-    },
-    {
-     "path": "Ego/Porsche/material_0_5.material",
-     "size": 1602,
-     "sha256": "2c28cfd8758b9f88f14506968ac95990773f90e3f72ca1ead97a6498c1fa175a"
-    },
-    {
-     "path": "Ego/Porsche/material_0_6.material",
-     "size": 1602,
-     "sha256": "ce282039f725e24b4b2d7e35ff841f549f6bff9032e257c8f52d72312e4757aa"
-    },
-    {
-     "path": "Ego/Porsche/material_0_7.material",
-     "size": 1614,
-     "sha256": "d8942c434f0b86aeaa05ca3c5446c843e977924dd1f4c650feef75b92aceeec4"
-    },
-    {
-     "path": "Ego/Porsche/material_0_8.material",
-     "size": 1614,
-     "sha256": "b45032006058dfa7d8e88e8bf6eb1a374829dc0a60d06b47961ccd99997351b7"
-    },
-    {
-     "path": "Ego/Porsche/material_0_9.material",
-     "size": 1590,
-     "sha256": "50445abc3662deabfdd789b735205da17dc48f4c9285a592cbc52c879a2ffa08"
-    },
-    {
      "path": "Ego/Porsche/PorscheVisual.scn",
      "size": 3958546,
      "sha256": "5a8c3a02ef53f70d246553e605df16b05de44de5b2f11bf7fc2a7570b639f6f2"
@@ -143,216 +83,6 @@
      "path": "Ego/Porsche/StudioOverride.gd",
      "size": 2119,
      "sha256": "1cc4495aa3de95d87252e1b316a749d82f797340d2a32105715052f79bae754b"
-    },
-    {
-     "path": "Ego/Porsche/textures/material_0_10_baseColor.jpeg.import",
-     "size": 791,
-     "sha256": "fd07f3d57b5de82cb2aa431be5d64dad67765b92829ecf99b74dafbdbece7afc"
-    },
-    {
-     "path": "Ego/Porsche/textures/material_0_1_metallicRoughness.png.import",
-     "size": 809,
-     "sha256": "6628731bd0cc1b82367ac912384f5a78361cd4a2e381a6a5f9f696f7d7b55b64"
-    },
-    {
-     "path": "Ego/Porsche/textures/material_0_2_baseColor.png.import",
-     "size": 785,
-     "sha256": "4204673286555fb4add3b2e0ea9757b975b72e11006bd8f72b00a91aa9f72336"
-    },
-    {
-     "path": "Ego/Porsche/textures/material_0_3_baseColor.png.import",
-     "size": 785,
-     "sha256": "68bb106f5432099ca3701e2f25eb695e929ac48bf7bdaa26f04641b4e203b126"
-    },
-    {
-     "path": "Ego/Porsche/textures/material_0_4_baseColor.png.import",
-     "size": 785,
-     "sha256": "5c9827a2c14d27504efa2ce931638138410cd0b14183adb76e66193f6ef2fec9"
-    },
-    {
-     "path": "Ego/Porsche/textures/material_0_6_baseColor.png.import",
-     "size": 785,
-     "sha256": "c6510246a9cf7623837bf25c05ba262114e7835ca7bf77826d3fe54018b0cb10"
-    },
-    {
-     "path": "Ego/Porsche/textures/material_0_7_baseColor.png.import",
-     "size": 785,
-     "sha256": "43c71ffd4e69501ef3eac27e9c3fc776bdc06aa5605e2f05c4a4f20112ff6a24"
-    },
-    {
-     "path": "Ego/Porsche/textures/material_0_8_baseColor.png.import",
-     "size": 785,
-     "sha256": "b20c2d8df85a2b2f02c7b789626229f6e6b44cbe115ae9a23ccd3fccce2b484f"
-    },
-    {
-     "path": "Ego/Porsche/textures/material_0_9_baseColor.png.import",
-     "size": 785,
-     "sha256": "4ba5a9196c8402a2ba1a0b80edf03b09aea9425e5c4f9374dc2f532127eb917b"
-    },
-    {
-     "path": "Ego/Porsche/textures/material_0_baseColor.jpeg.import",
-     "size": 782,
-     "sha256": "1a87323565d925e6fc152dc27aaf38ef0da5e85a836aa9023b107aafe870719d"
-    },
-    {
-     "path": "Ego/Porsche/textures/material_0_metallicRoughness.png.import",
-     "size": 803,
-     "sha256": "92bf86210a09621cb58fb8f7178f82f46266ec85412b3cc7a7a606f47f996e7c"
-    },
-    {
-     "path": "Ego/Porsche/textures/material_0_normal.jpeg.import",
-     "size": 773,
-     "sha256": "c91da24cf0d4f2b0ffd2e4b0b3ec14e5c819c6cb556eca8c713ec55a64bef45a"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/material_0_10_baseColor.jpeg-f1475a9e1a920d2502eb24ec1f1d94f2.stex",
-     "size": 5794059,
-     "sha256": "c8b2621c8df6adb55516274fc5806f1167b8af124ccf0886c88883947538424d"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/material_0_1_metallicRoughness.png-1f25435bbacba5e0d89a5dd84a16665c.stex",
-     "size": 1923195,
-     "sha256": "401aef252cd5b9f3fafae7ef4a11004b170e805c201a52bc4934c1111b5a73e5"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/material_0_2_baseColor.png-7aee94b94f1662242b910b07ddac3167.stex",
-     "size": 56681,
-     "sha256": "b18d41794043e0569d7d525a758e924124cde715e0014d09a430362e92ff9639"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/material_0_3_baseColor.png-20a8fbc07bb664e19b2d1388fd324667.stex",
-     "size": 718098,
-     "sha256": "1ad200d6246c5de47c87b469f0433105ced5c88c3937cf578f4df983464d2fbb"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/material_0_4_baseColor.png-4abe0cf616eb9df0e5336a6ca365845e.stex",
-     "size": 304408,
-     "sha256": "cab4bfaba2244f0ce69e926ce98af78b60ff7c69ba9753ab49cbc2dda2fd169c"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/material_0_6_baseColor.png-c4fb289b26b926f051ed7df962ab43d8.stex",
-     "size": 342926,
-     "sha256": "d4b1f0ad77f0dfc04924968e24485e69f28f2f564d962e66a01ba2aa61d400e8"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/material_0_7_baseColor.png-5931f98b55700f5b44564490273a4afd.stex",
-     "size": 160676,
-     "sha256": "3b0da7b8c18b8d9cf2bdcc13acead0d30e97d6176217484ac504e1c91e87a42b"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/material_0_8_baseColor.png-e2d3d9f5dc331b4b2ffb79879bf868fe.stex",
-     "size": 160676,
-     "sha256": "3b0da7b8c18b8d9cf2bdcc13acead0d30e97d6176217484ac504e1c91e87a42b"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/material_0_9_baseColor.png-6c55ea71e3e3f0647b5dee7e17690184.stex",
-     "size": 342926,
-     "sha256": "d4b1f0ad77f0dfc04924968e24485e69f28f2f564d962e66a01ba2aa61d400e8"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/material_0_baseColor.jpeg-da58b72f63a6e0fec5779fe758654343.stex",
-     "size": 3665035,
-     "sha256": "a36177f349f2989a65b697dd852ba232b87a002c8320d73a4dc09035b645b052"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/material_0_metallicRoughness.png-a1e20e2178d044db01d0f8049c6c5fd2.stex",
-     "size": 2042581,
-     "sha256": "88c710f16e9df997d89d96aeeac6abc67fecca5393120f9a55d515f00dee898c"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/material_0_normal.jpeg-4eef178c54a4d45f01f583ab8386a7d8.stex",
-     "size": 3994952,
-     "sha256": "cfdd295e22293215a53bd477f648270c6fb291cb6925df3fd13bbcbeae020f88"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/Tire1Mtl.001_1_metallicRoughness.png-2dee2af1e7b2c4518abb06c00f81944d.stex",
-     "size": 23857,
-     "sha256": "b6dd869d98a5ec22388b784b5ba4a25e7ed057cac906e6c8b2b1418c1a8ed559"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/Tire1Mtl.001_1_normal.png-970c3d1949b7b52a62d9d7cb93ce5e23.stex",
-     "size": 1068655,
-     "sha256": "1b5573a02f614d16d43afb7cc9874b9696d4ee4f5e9fc425982b4f9df5043f4b"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/Tire1Mtl.001_baseColor.png-11d9ee198df7c5c460252b000f8daac3.stex",
-     "size": 115781,
-     "sha256": "32c85aafbf24f1448306b2e1fec615049b7d7c101d237acdbd0a407aab2df275"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/TwiXeR_992_chrome.003_metallicRoughness.png-6603974c6ef7d41cb0ec5383a617ccb0.stex",
-     "size": 892931,
-     "sha256": "10f6241ba485dc70aaa79bbf3aedb69b98c134fac2bbf30ca68b894265756f22"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/TwiXeR_992_ID03_stitch_001_111111FF.006_specularf0.png-d5d66d3da64074d81b2cc3ecfa1cc834.stex",
-     "size": 17528,
-     "sha256": "dfec61d1eaebd4f0b6d87cd8d2d5724849d9e576dea101e073a4be5f788ebe4d"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/TwiXeR_992_plastic.004_normal.png-83cb3f376bc5d9e8b667144de578b263.stex",
-     "size": 33511,
-     "sha256": "3f8ef9ad09c58d554f3208fa7affed729b7667e36704fd86e5d207e637a1daa4"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/TwiXeR_992_seat_leather.004_normal.png-836361c40a342cfa80c424ac4c67f750.stex",
-     "size": 33511,
-     "sha256": "3f8ef9ad09c58d554f3208fa7affed729b7667e36704fd86e5d207e637a1daa4"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/wheel.007_baseColor.png-025b5fd9b12f927cbebb017377669035.stex",
-     "size": 178402,
-     "sha256": "9a2ca9c3c4ca637fdcd8a483795c27edfe8b05816b8221d30fbca4b6451bb0a5"
-    },
-    {
-     "path": "Ego/Porsche/textures/stex/wheel.007_transmission.png-e293169a5dc737a04cab8e62037f8df9.stex",
-     "size": 150633,
-     "sha256": "04f746ebee7fe1743e83a9bd99c4f5bd6e652b478d7b14448d2bc197ba4505e8"
-    },
-    {
-     "path": "Ego/Porsche/textures/Tire1Mtl.001_1_metallicRoughness.png.import",
-     "size": 815,
-     "sha256": "3a6bfb1ab37a08a45d6faa9b403fe0c5c8c9b7a2c0911f892865131cfdc69625"
-    },
-    {
-     "path": "Ego/Porsche/textures/Tire1Mtl.001_1_normal.png.import",
-     "size": 782,
-     "sha256": "abaecc56790a2785893f9d2e3735b1fa9d8569ccdef62250a1d86b06fa0d408d"
-    },
-    {
-     "path": "Ego/Porsche/textures/Tire1Mtl.001_baseColor.png.import",
-     "size": 785,
-     "sha256": "d117bb1fe25bef7d5ded42669703cf43066b5ba3d17dcb1c7975037516681de5"
-    },
-    {
-     "path": "Ego/Porsche/textures/TwiXeR_992_chrome.003_metallicRoughness.png.import",
-     "size": 836,
-     "sha256": "dc6dae8eb6b1b1a3fe9f762a5cf8ae2e8f23beb47f2c9a87d6bac57d5d63d149"
-    },
-    {
-     "path": "Ego/Porsche/textures/TwiXeR_992_ID03_stitch_001_111111FF.006_specularf0.png.import",
-     "size": 869,
-     "sha256": "8edccc94ba5006b105df03347c64f072c8faec0a3a2f93e8c824de7cae788098"
-    },
-    {
-     "path": "Ego/Porsche/textures/TwiXeR_992_plastic.004_normal.png.import",
-     "size": 806,
-     "sha256": "310cf6815a7cd25c305b7d725e91b3362d385f2444e0ac51a1b0e14fc8ab32f7"
-    },
-    {
-     "path": "Ego/Porsche/textures/TwiXeR_992_seat_leather.004_normal.png.import",
-     "size": 821,
-     "sha256": "de45b2263fa0d327688678f76069132563fb2f6024b43bcb1f919a7472053c0a"
-    },
-    {
-     "path": "Ego/Porsche/textures/wheel.007_baseColor.png.import",
-     "size": 776,
-     "sha256": "85b81c03542032017e727d47a3d2c7afbe4f0b6cfa202ac42ef1c300735057b0"
-    },
-    {
-     "path": "Ego/Porsche/textures/wheel.007_transmission.png.import",
-     "size": 785,
-     "sha256": "67a464468db5bca8a45b129d36d8e57e5466e2a4d7d891691d8bf89b8861ea79"
     },
     {
      "path": "Ego/Porsche/Tire1Mtl_001.material",
@@ -368,6 +98,81 @@
      "path": "Ego/Porsche/Tire1Mtl_001_1.material",
      "size": 1714,
      "sha256": "0f4e76563b87bde321f4ab4e5039536eb0d57dfa5f480607424481c5f3dca5af"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID01_plastic_lgl_010101FF.material",
+     "size": 1686,
+     "sha256": "f9da1d4bddfa75b3ffe3e2142b0b0cf5a5ec47da9720ff54b91b812804541a32"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID02_leather_MGL_003.material",
+     "size": 1676,
+     "sha256": "cb01b4212ae7d24e491c8ecb8e0b90a49a853691ce23a6807067b870f9d4e68e"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID03_stitch_001_111111FF_006.material",
+     "size": 1764,
+     "sha256": "b8254ad41d5d70bcbe6af2867a7b709be82740a6fe8322069dfd7091910ed004"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID03_stitch_001vents_a_004.material",
+     "size": 1688,
+     "sha256": "b156f8a5a12e7d62069c8e92134588c1738ccf8a8b60801f4cc6f160bc06f2f3"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID04_plastic_textured_001_060606FF_001.material",
+     "size": 1712,
+     "sha256": "7e86e4febb0d35717dc3ac82fd22b82b0f7de568778cd2aa479e798448c065ce"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID04_plastic_textured_001_060606FF_002.material",
+     "size": 1688,
+     "sha256": "9bc724a49de1811bf5fb79dd9b1b78e283952a5589a906196d5d340dd499791f"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID04_plastic_textured_001shifterassy_a_003.material",
+     "size": 1720,
+     "sha256": "744d7db48f4f77f8697de10d2425731540a0853f57707e53379034578f7efbce"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID05_leather_coarse_mgl_FFFFFFFF_001.material",
+     "size": 1708,
+     "sha256": "a1739d169a7c9186ce75d9568babde5b5a5b14694a3db3570487282df891a046"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID05_leather_coarse_mglshifterassy_a_2_002.material",
+     "size": 1720,
+     "sha256": "feda86a1c0e13770b3ff850c0e29ac2de282043e8b0b191884fe528401fc81eb"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID05_leather_coarse_mglvents_a_003.material",
+     "size": 1680,
+     "sha256": "c7335faf09bc4e89a512bb6b566b94c64746be8653229cc3ddbce1c9dcd0d6c8"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID08_fabric_002_001.material",
+     "size": 1662,
+     "sha256": "35cc1d6efe45ab08a041e10dd56666fd8fc66516a2cea1e629034d0cea4d2d81"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID08_fabric_002_B60000FF_001.material",
+     "size": 1692,
+     "sha256": "976c4136dd1129ce460299873497770b7037108a4332dd8f9346bea10ea0bdfa"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID08_fabric_002_FFFFFFFF_003.material",
+     "size": 1692,
+     "sha256": "edd9ec49b093caa78ebeae96c7b9d3c36fffa8714cdee286edf8d475d00fdb0a"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID08_fabric_002centerconsolestructure_a_003.material",
+     "size": 1698,
+     "sha256": "4927f7e1d1f75c3732af755e03504bb76772c97055327a37a11ae540c0d3cdda"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_Interior_D.material",
+     "size": 1644,
+     "sha256": "0594edeb129d45330103ff9b925f2e4b4eb23c10bf3fb11cf137f5ab6bd9987a"
     },
     {
      "path": "Ego/Porsche/TwiXeR_992_antichrome_001.material",
@@ -465,76 +270,6 @@
      "sha256": "3dd6288807e4e1af77f5ee5af5ea8f8ef6fb12a47d9701cc1a2c6a2496ca6f9b"
     },
     {
-     "path": "Ego/Porsche/TwiXeR_992_ID01_plastic_lgl_010101FF.material",
-     "size": 1686,
-     "sha256": "f9da1d4bddfa75b3ffe3e2142b0b0cf5a5ec47da9720ff54b91b812804541a32"
-    },
-    {
-     "path": "Ego/Porsche/TwiXeR_992_ID02_leather_MGL_003.material",
-     "size": 1676,
-     "sha256": "cb01b4212ae7d24e491c8ecb8e0b90a49a853691ce23a6807067b870f9d4e68e"
-    },
-    {
-     "path": "Ego/Porsche/TwiXeR_992_ID03_stitch_001_111111FF_006.material",
-     "size": 1764,
-     "sha256": "b8254ad41d5d70bcbe6af2867a7b709be82740a6fe8322069dfd7091910ed004"
-    },
-    {
-     "path": "Ego/Porsche/TwiXeR_992_ID03_stitch_001vents_a_004.material",
-     "size": 1688,
-     "sha256": "b156f8a5a12e7d62069c8e92134588c1738ccf8a8b60801f4cc6f160bc06f2f3"
-    },
-    {
-     "path": "Ego/Porsche/TwiXeR_992_ID04_plastic_textured_001_060606FF_001.material",
-     "size": 1712,
-     "sha256": "7e86e4febb0d35717dc3ac82fd22b82b0f7de568778cd2aa479e798448c065ce"
-    },
-    {
-     "path": "Ego/Porsche/TwiXeR_992_ID04_plastic_textured_001_060606FF_002.material",
-     "size": 1688,
-     "sha256": "9bc724a49de1811bf5fb79dd9b1b78e283952a5589a906196d5d340dd499791f"
-    },
-    {
-     "path": "Ego/Porsche/TwiXeR_992_ID04_plastic_textured_001shifterassy_a_003.material",
-     "size": 1720,
-     "sha256": "744d7db48f4f77f8697de10d2425731540a0853f57707e53379034578f7efbce"
-    },
-    {
-     "path": "Ego/Porsche/TwiXeR_992_ID05_leather_coarse_mgl_FFFFFFFF_001.material",
-     "size": 1708,
-     "sha256": "a1739d169a7c9186ce75d9568babde5b5a5b14694a3db3570487282df891a046"
-    },
-    {
-     "path": "Ego/Porsche/TwiXeR_992_ID05_leather_coarse_mglshifterassy_a_2_002.material",
-     "size": 1720,
-     "sha256": "feda86a1c0e13770b3ff850c0e29ac2de282043e8b0b191884fe528401fc81eb"
-    },
-    {
-     "path": "Ego/Porsche/TwiXeR_992_ID05_leather_coarse_mglvents_a_003.material",
-     "size": 1680,
-     "sha256": "c7335faf09bc4e89a512bb6b566b94c64746be8653229cc3ddbce1c9dcd0d6c8"
-    },
-    {
-     "path": "Ego/Porsche/TwiXeR_992_ID08_fabric_002_001.material",
-     "size": 1662,
-     "sha256": "35cc1d6efe45ab08a041e10dd56666fd8fc66516a2cea1e629034d0cea4d2d81"
-    },
-    {
-     "path": "Ego/Porsche/TwiXeR_992_ID08_fabric_002_B60000FF_001.material",
-     "size": 1692,
-     "sha256": "976c4136dd1129ce460299873497770b7037108a4332dd8f9346bea10ea0bdfa"
-    },
-    {
-     "path": "Ego/Porsche/TwiXeR_992_ID08_fabric_002_FFFFFFFF_003.material",
-     "size": 1692,
-     "sha256": "edd9ec49b093caa78ebeae96c7b9d3c36fffa8714cdee286edf8d475d00fdb0a"
-    },
-    {
-     "path": "Ego/Porsche/TwiXeR_992_ID08_fabric_002centerconsolestructure_a_003.material",
-     "size": 1698,
-     "sha256": "4927f7e1d1f75c3732af755e03504bb76772c97055327a37a11ae540c0d3cdda"
-    },
-    {
      "path": "Ego/Porsche/TwiXeR_992_int_chrome_003.material",
      "size": 1664,
      "sha256": "7bfcadaf99c0aa196f7aa7d17671c3b0b2738ddf8107af5b58ba2f3b5dc1a08c"
@@ -548,11 +283,6 @@
      "path": "Ego/Porsche/TwiXeR_992_int_chrome_007.material",
      "size": 1664,
      "sha256": "177e390600656939a1886177a07251557cf7b575b21f546365be06c74b697d09"
-    },
-    {
-     "path": "Ego/Porsche/TwiXeR_992_Interior_D.material",
-     "size": 1644,
-     "sha256": "0594edeb129d45330103ff9b925f2e4b4eb23c10bf3fb11cf137f5ab6bd9987a"
     },
     {
      "path": "Ego/Porsche/TwiXeR_992_led_lights_001.material",
@@ -668,6 +398,276 @@
      "path": "Ego/Porsche/Wheel.gd",
      "size": 330,
      "sha256": "26474f90b6125339120ea64076a359d3fe5de71f3f947827ef8468a630332dd1"
+    },
+    {
+     "path": "Ego/Porsche/material_0.material",
+     "size": 1838,
+     "sha256": "da2a29cfbacff03eca9e78946da87036bf9a930e61eb049a3013407d348e21d1"
+    },
+    {
+     "path": "Ego/Porsche/material_0_0.material",
+     "size": 1614,
+     "sha256": "fb717d86ed1a31804a25177770b71c0f85aad4f597e4b60c32c4a8c47191055a"
+    },
+    {
+     "path": "Ego/Porsche/material_0_1.material",
+     "size": 1626,
+     "sha256": "f787503f6621d0a2fb0d7f8bdc2d438144ae702a8d10b9589f420b80269f6f4e"
+    },
+    {
+     "path": "Ego/Porsche/material_0_10.material",
+     "size": 1592,
+     "sha256": "3cef26c8a31cfa2dde9197a3ccc71173e9e2dfa35152c44a4fec4c04db2964bd"
+    },
+    {
+     "path": "Ego/Porsche/material_0_2.material",
+     "size": 1602,
+     "sha256": "98999736648b06741d6d623e99541b0ffaec5f1451c459a00c52bbdf6399fd7f"
+    },
+    {
+     "path": "Ego/Porsche/material_0_3.material",
+     "size": 1602,
+     "sha256": "5e445191db0b2322cf7ac40c1cfd6912ea1ceba3376f5b80545dc41c87e7bd25"
+    },
+    {
+     "path": "Ego/Porsche/material_0_4.material",
+     "size": 1614,
+     "sha256": "3fff23c5b67237544ee085354dbf751f9d3b5bae1a857b50f2500fe8df1e9ad7"
+    },
+    {
+     "path": "Ego/Porsche/material_0_5.material",
+     "size": 1602,
+     "sha256": "2c28cfd8758b9f88f14506968ac95990773f90e3f72ca1ead97a6498c1fa175a"
+    },
+    {
+     "path": "Ego/Porsche/material_0_6.material",
+     "size": 1602,
+     "sha256": "ce282039f725e24b4b2d7e35ff841f549f6bff9032e257c8f52d72312e4757aa"
+    },
+    {
+     "path": "Ego/Porsche/material_0_7.material",
+     "size": 1614,
+     "sha256": "d8942c434f0b86aeaa05ca3c5446c843e977924dd1f4c650feef75b92aceeec4"
+    },
+    {
+     "path": "Ego/Porsche/material_0_8.material",
+     "size": 1614,
+     "sha256": "b45032006058dfa7d8e88e8bf6eb1a374829dc0a60d06b47961ccd99997351b7"
+    },
+    {
+     "path": "Ego/Porsche/material_0_9.material",
+     "size": 1590,
+     "sha256": "50445abc3662deabfdd789b735205da17dc48f4c9285a592cbc52c879a2ffa08"
+    },
+    {
+     "path": "Ego/Porsche/textures/Tire1Mtl.001_1_metallicRoughness.png.import",
+     "size": 815,
+     "sha256": "3a6bfb1ab37a08a45d6faa9b403fe0c5c8c9b7a2c0911f892865131cfdc69625"
+    },
+    {
+     "path": "Ego/Porsche/textures/Tire1Mtl.001_1_normal.png.import",
+     "size": 782,
+     "sha256": "abaecc56790a2785893f9d2e3735b1fa9d8569ccdef62250a1d86b06fa0d408d"
+    },
+    {
+     "path": "Ego/Porsche/textures/Tire1Mtl.001_baseColor.png.import",
+     "size": 785,
+     "sha256": "d117bb1fe25bef7d5ded42669703cf43066b5ba3d17dcb1c7975037516681de5"
+    },
+    {
+     "path": "Ego/Porsche/textures/TwiXeR_992_ID03_stitch_001_111111FF.006_specularf0.png.import",
+     "size": 869,
+     "sha256": "8edccc94ba5006b105df03347c64f072c8faec0a3a2f93e8c824de7cae788098"
+    },
+    {
+     "path": "Ego/Porsche/textures/TwiXeR_992_chrome.003_metallicRoughness.png.import",
+     "size": 836,
+     "sha256": "dc6dae8eb6b1b1a3fe9f762a5cf8ae2e8f23beb47f2c9a87d6bac57d5d63d149"
+    },
+    {
+     "path": "Ego/Porsche/textures/TwiXeR_992_plastic.004_normal.png.import",
+     "size": 806,
+     "sha256": "310cf6815a7cd25c305b7d725e91b3362d385f2444e0ac51a1b0e14fc8ab32f7"
+    },
+    {
+     "path": "Ego/Porsche/textures/TwiXeR_992_seat_leather.004_normal.png.import",
+     "size": 821,
+     "sha256": "de45b2263fa0d327688678f76069132563fb2f6024b43bcb1f919a7472053c0a"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_10_baseColor.jpeg.import",
+     "size": 791,
+     "sha256": "fd07f3d57b5de82cb2aa431be5d64dad67765b92829ecf99b74dafbdbece7afc"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_1_metallicRoughness.png.import",
+     "size": 809,
+     "sha256": "6628731bd0cc1b82367ac912384f5a78361cd4a2e381a6a5f9f696f7d7b55b64"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_2_baseColor.png.import",
+     "size": 785,
+     "sha256": "4204673286555fb4add3b2e0ea9757b975b72e11006bd8f72b00a91aa9f72336"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_3_baseColor.png.import",
+     "size": 785,
+     "sha256": "68bb106f5432099ca3701e2f25eb695e929ac48bf7bdaa26f04641b4e203b126"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_4_baseColor.png.import",
+     "size": 785,
+     "sha256": "5c9827a2c14d27504efa2ce931638138410cd0b14183adb76e66193f6ef2fec9"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_6_baseColor.png.import",
+     "size": 785,
+     "sha256": "c6510246a9cf7623837bf25c05ba262114e7835ca7bf77826d3fe54018b0cb10"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_7_baseColor.png.import",
+     "size": 785,
+     "sha256": "43c71ffd4e69501ef3eac27e9c3fc776bdc06aa5605e2f05c4a4f20112ff6a24"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_8_baseColor.png.import",
+     "size": 785,
+     "sha256": "b20c2d8df85a2b2f02c7b789626229f6e6b44cbe115ae9a23ccd3fccce2b484f"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_9_baseColor.png.import",
+     "size": 785,
+     "sha256": "4ba5a9196c8402a2ba1a0b80edf03b09aea9425e5c4f9374dc2f532127eb917b"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_baseColor.jpeg.import",
+     "size": 782,
+     "sha256": "1a87323565d925e6fc152dc27aaf38ef0da5e85a836aa9023b107aafe870719d"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_metallicRoughness.png.import",
+     "size": 803,
+     "sha256": "92bf86210a09621cb58fb8f7178f82f46266ec85412b3cc7a7a606f47f996e7c"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_normal.jpeg.import",
+     "size": 773,
+     "sha256": "c91da24cf0d4f2b0ffd2e4b0b3ec14e5c819c6cb556eca8c713ec55a64bef45a"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/Tire1Mtl.001_1_metallicRoughness.png-2dee2af1e7b2c4518abb06c00f81944d.stex",
+     "size": 23857,
+     "sha256": "b6dd869d98a5ec22388b784b5ba4a25e7ed057cac906e6c8b2b1418c1a8ed559"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/Tire1Mtl.001_1_normal.png-970c3d1949b7b52a62d9d7cb93ce5e23.stex",
+     "size": 1068655,
+     "sha256": "1b5573a02f614d16d43afb7cc9874b9696d4ee4f5e9fc425982b4f9df5043f4b"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/Tire1Mtl.001_baseColor.png-11d9ee198df7c5c460252b000f8daac3.stex",
+     "size": 115781,
+     "sha256": "32c85aafbf24f1448306b2e1fec615049b7d7c101d237acdbd0a407aab2df275"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/TwiXeR_992_ID03_stitch_001_111111FF.006_specularf0.png-d5d66d3da64074d81b2cc3ecfa1cc834.stex",
+     "size": 17528,
+     "sha256": "dfec61d1eaebd4f0b6d87cd8d2d5724849d9e576dea101e073a4be5f788ebe4d"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/TwiXeR_992_chrome.003_metallicRoughness.png-6603974c6ef7d41cb0ec5383a617ccb0.stex",
+     "size": 892931,
+     "sha256": "10f6241ba485dc70aaa79bbf3aedb69b98c134fac2bbf30ca68b894265756f22"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/TwiXeR_992_plastic.004_normal.png-83cb3f376bc5d9e8b667144de578b263.stex",
+     "size": 33511,
+     "sha256": "3f8ef9ad09c58d554f3208fa7affed729b7667e36704fd86e5d207e637a1daa4"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/TwiXeR_992_seat_leather.004_normal.png-836361c40a342cfa80c424ac4c67f750.stex",
+     "size": 33511,
+     "sha256": "3f8ef9ad09c58d554f3208fa7affed729b7667e36704fd86e5d207e637a1daa4"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_10_baseColor.jpeg-f1475a9e1a920d2502eb24ec1f1d94f2.stex",
+     "size": 5794059,
+     "sha256": "c8b2621c8df6adb55516274fc5806f1167b8af124ccf0886c88883947538424d"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_1_metallicRoughness.png-1f25435bbacba5e0d89a5dd84a16665c.stex",
+     "size": 1923195,
+     "sha256": "401aef252cd5b9f3fafae7ef4a11004b170e805c201a52bc4934c1111b5a73e5"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_2_baseColor.png-7aee94b94f1662242b910b07ddac3167.stex",
+     "size": 56681,
+     "sha256": "b18d41794043e0569d7d525a758e924124cde715e0014d09a430362e92ff9639"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_3_baseColor.png-20a8fbc07bb664e19b2d1388fd324667.stex",
+     "size": 718098,
+     "sha256": "1ad200d6246c5de47c87b469f0433105ced5c88c3937cf578f4df983464d2fbb"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_4_baseColor.png-4abe0cf616eb9df0e5336a6ca365845e.stex",
+     "size": 304408,
+     "sha256": "cab4bfaba2244f0ce69e926ce98af78b60ff7c69ba9753ab49cbc2dda2fd169c"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_6_baseColor.png-c4fb289b26b926f051ed7df962ab43d8.stex",
+     "size": 342926,
+     "sha256": "d4b1f0ad77f0dfc04924968e24485e69f28f2f564d962e66a01ba2aa61d400e8"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_7_baseColor.png-5931f98b55700f5b44564490273a4afd.stex",
+     "size": 160676,
+     "sha256": "3b0da7b8c18b8d9cf2bdcc13acead0d30e97d6176217484ac504e1c91e87a42b"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_8_baseColor.png-e2d3d9f5dc331b4b2ffb79879bf868fe.stex",
+     "size": 160676,
+     "sha256": "3b0da7b8c18b8d9cf2bdcc13acead0d30e97d6176217484ac504e1c91e87a42b"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_9_baseColor.png-6c55ea71e3e3f0647b5dee7e17690184.stex",
+     "size": 342926,
+     "sha256": "d4b1f0ad77f0dfc04924968e24485e69f28f2f564d962e66a01ba2aa61d400e8"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_baseColor.jpeg-da58b72f63a6e0fec5779fe758654343.stex",
+     "size": 3665035,
+     "sha256": "a36177f349f2989a65b697dd852ba232b87a002c8320d73a4dc09035b645b052"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_metallicRoughness.png-a1e20e2178d044db01d0f8049c6c5fd2.stex",
+     "size": 2042581,
+     "sha256": "88c710f16e9df997d89d96aeeac6abc67fecca5393120f9a55d515f00dee898c"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_normal.jpeg-4eef178c54a4d45f01f583ab8386a7d8.stex",
+     "size": 3994952,
+     "sha256": "cfdd295e22293215a53bd477f648270c6fb291cb6925df3fd13bbcbeae020f88"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/wheel.007_baseColor.png-025b5fd9b12f927cbebb017377669035.stex",
+     "size": 178402,
+     "sha256": "9a2ca9c3c4ca637fdcd8a483795c27edfe8b05816b8221d30fbca4b6451bb0a5"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/wheel.007_transmission.png-e293169a5dc737a04cab8e62037f8df9.stex",
+     "size": 150633,
+     "sha256": "04f746ebee7fe1743e83a9bd99c4f5bd6e652b478d7b14448d2bc197ba4505e8"
+    },
+    {
+     "path": "Ego/Porsche/textures/wheel.007_baseColor.png.import",
+     "size": 776,
+     "sha256": "85b81c03542032017e727d47a3d2c7afbe4f0b6cfa202ac42ef1c300735057b0"
+    },
+    {
+     "path": "Ego/Porsche/textures/wheel.007_transmission.png.import",
+     "size": 785,
+     "sha256": "67a464468db5bca8a45b129d36d8e57e5466e2a4d7d891691d8bf89b8861ea79"
     },
     {
      "path": "Ego/Porsche/wheel_007.material",
@@ -1057,7 +1057,7 @@
     ],
     "shots": []
    },
-   "download_size": 27098742,
+   "download_size": 27098955,
    "notes": "由 MODEL_Y 资源静态改为 Model 3 入口场景；需要用车机原厂包重新计算 needs/files，并通过 pack.py 校验。"
   },
   {
@@ -1209,6 +1209,16 @@
      "sha256": "02fe69b62fc7d9a5e0bde58f47ec80596a746b1c230e767058d4010dbc2badfa"
     },
     {
+     "path": "Ego/Dallenbach/StudioOverride.gd",
+     "size": 2119,
+     "sha256": "1cc4495aa3de95d87252e1b316a749d82f797340d2a32105715052f79bae754b"
+    },
+    {
+     "path": "Ego/Dallenbach/Wheel.gd",
+     "size": 330,
+     "sha256": "26474f90b6125339120ea64076a359d3fe5de71f3f947827ef8468a630332dd1"
+    },
+    {
      "path": "Ego/Dallenbach/mat_0.material",
      "size": 2078,
      "sha256": "3ecd1b9c524fb4e4c802faa9bd52d05fa361df5dfa6dc05fb35e4387dca56e05"
@@ -1277,11 +1287,6 @@
      "path": "Ego/Dallenbach/mat_9.material",
      "size": 1697,
      "sha256": "312e6cb25205b961602198b05849d073bb80ba1044c3818cf33c7f8f511904dd"
-    },
-    {
-     "path": "Ego/Dallenbach/StudioOverride.gd",
-     "size": 2119,
-     "sha256": "1cc4495aa3de95d87252e1b316a749d82f797340d2a32105715052f79bae754b"
     },
     {
      "path": "Ego/Dallenbach/textures/mat_0_baseColor.png.import",
@@ -1532,11 +1537,6 @@
      "path": "Ego/Dallenbach/textures/stex/mat_9_baseColor.png-2008194b54f06c2f267ecae06be058ce.stex",
      "size": 407571,
      "sha256": "93a3b6623870bb13e68c5929aa06328061616f1fb77f5c653f7834f0d26185a3"
-    },
-    {
-     "path": "Ego/Dallenbach/Wheel.gd",
-     "size": 330,
-     "sha256": "26474f90b6125339120ea64076a359d3fe5de71f3f947827ef8468a630332dd1"
     }
    ],
    "needs": [
@@ -1921,13 +1921,14 @@
     ],
     "shots": [
      {
+      "title": "车门",
       "path": "models/dallenbach-m3/preview/shot_doors.jpg",
       "size": 82702,
       "sha256": "67f922ca9b01abcb29eb7bccbdc6521f5ac8704e7257ddc60da032524e4ef62b"
      }
     ]
    },
-   "download_size": 13176887,
+   "download_size": 13177213,
    "notes": "由 MODEL_Y 资源静态改为 Model 3 入口场景；需要用车机原厂包重新计算 needs/files，并通过 pack.py 校验。"
   },
   {
