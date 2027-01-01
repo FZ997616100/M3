@@ -1,5 +1,5 @@
 extends Spatial
-var mode = "turn"
+export(String, "turn", "reverse") var mode = "turn"
 func _process(delta):
     var on = false
     var root = get_parent()

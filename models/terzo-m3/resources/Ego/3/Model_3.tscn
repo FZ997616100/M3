@@ -670,6 +670,7 @@ mesh = ExtResource( 236 )
 [node name="TerzoTurnSignals" parent="." instance=ExtResource( 242 )]
 
 [node name="TerzoReverseLights" parent="." instance=ExtResource( 243 )]
+mode = "reverse"
 
 [node name="TerzoWing" parent="." instance=ExtResource( 244 )]
 

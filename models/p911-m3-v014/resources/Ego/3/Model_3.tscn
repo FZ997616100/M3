@@ -75,30 +75,6 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id=10]
 length = 1.5
-tracks/0/type = "value"
-tracks/0/path = NodePath("Spatials/Wheel_LF_Spatial:translation")
-tracks/0/interp = 2
-tracks/0/loop_wrap = true
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/keys = {
-"times": PoolRealArray( 0, 0.35, 1.2, 1.5 ),
-"transitions": PoolRealArray( 1, 1, 1, 1 ),
-"update": 0,
-"values": [ Vector3( 1.458, 0.355, -0.81 ), Vector3( 1.458, 0.355, -0.867931 ), Vector3( 1.458, 0.355, -1.29276 ), Vector3( 1.458, 0.355, -1.29276 ) ]
-}
-tracks/1/type = "value"
-tracks/1/path = NodePath("Spatials/F1_WShadow_LF:translation")
-tracks/1/interp = 2
-tracks/1/loop_wrap = true
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/keys = {
-"times": PoolRealArray( 0, 0.35, 1.2, 1.5 ),
-"transitions": PoolRealArray( 1, 1, 1, 1 ),
-"update": 0,
-"values": [ Vector3( 1.458, -0.005, -0.81 ), Vector3( 1.458, -0.005, -0.867931 ), Vector3( 1.458, -0.005, -1.29276 ), Vector3( 1.458, -0.005, -1.29276 ) ]
-}
 
 [sub_resource type="Animation" id=11]
 tracks/0/type = "value"
@@ -116,69 +92,9 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id=12]
 length = 1.5
-tracks/0/type = "value"
-tracks/0/path = NodePath("Spatials/Wheel_LR_Spatial:translation")
-tracks/0/interp = 2
-tracks/0/loop_wrap = true
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/keys = {
-"times": PoolRealArray( 0, 0.35, 1.2, 1.5 ),
-"transitions": PoolRealArray( 1, 1, 1, 1 ),
-"update": 0,
-"values": [ Vector3( -1.942, 0.355, -0.81 ), Vector3( -1.942, 0.355, -0.867931 ), Vector3( -1.942, 0.355, -1.29276 ), Vector3( -1.942, 0.355, -1.29276 ) ]
-}
-tracks/1/type = "value"
-tracks/1/path = NodePath("Spatials/F1_WShadow_LR:translation")
-tracks/1/interp = 2
-tracks/1/loop_wrap = true
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/keys = {
-"times": PoolRealArray( 0, 0.35, 1.2, 1.5 ),
-"transitions": PoolRealArray( 1, 1, 1, 1 ),
-"update": 0,
-"values": [ Vector3( -1.942, -0.005, -0.81 ), Vector3( -1.942, -0.005, -0.867931 ), Vector3( -1.942, -0.005, -1.29276 ), Vector3( -1.942, -0.005, -1.29276 ) ]
-}
-tracks/2/type = "value"
-tracks/2/path = NodePath("Spatials/F1_Band_LR:translation")
-tracks/2/interp = 2
-tracks/2/loop_wrap = true
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/keys = {
-"times": PoolRealArray( 0, 0.35, 1.2, 1.5 ),
-"transitions": PoolRealArray( 1, 1, 1, 1 ),
-"update": 0,
-"values": [ Vector3( -1.942, 0.355, -0.81 ), Vector3( -1.942, 0.355, -0.867931 ), Vector3( -1.942, 0.355, -1.29276 ), Vector3( -1.942, 0.355, -1.29276 ) ]
-}
 
 [sub_resource type="Animation" id=13]
 length = 1.5
-tracks/0/type = "value"
-tracks/0/path = NodePath("Spatials/Wheel_RF_Spatial:translation")
-tracks/0/interp = 2
-tracks/0/loop_wrap = true
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/keys = {
-"times": PoolRealArray( 0, 0.35, 1.2, 1.5 ),
-"transitions": PoolRealArray( 1, 1, 1, 1 ),
-"update": 0,
-"values": [ Vector3( 1.458, 0.355, 0.81 ), Vector3( 1.458, 0.355, 0.867931 ), Vector3( 1.458, 0.355, 1.29276 ), Vector3( 1.458, 0.355, 1.29276 ) ]
-}
-tracks/1/type = "value"
-tracks/1/path = NodePath("Spatials/F1_WShadow_RF:translation")
-tracks/1/interp = 2
-tracks/1/loop_wrap = true
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/keys = {
-"times": PoolRealArray( 0, 0.35, 1.2, 1.5 ),
-"transitions": PoolRealArray( 1, 1, 1, 1 ),
-"update": 0,
-"values": [ Vector3( 1.458, -0.005, 0.81 ), Vector3( 1.458, -0.005, 0.867931 ), Vector3( 1.458, -0.005, 1.29276 ), Vector3( 1.458, -0.005, 1.29276 ) ]
-}
 
 [sub_resource type="Animation" id=14]
 tracks/0/type = "value"
@@ -196,42 +112,6 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id=15]
 length = 1.5
-tracks/0/type = "value"
-tracks/0/path = NodePath("Spatials/Wheel_RR_Spatial:translation")
-tracks/0/interp = 2
-tracks/0/loop_wrap = true
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/keys = {
-"times": PoolRealArray( 0, 0.35, 1.2, 1.5 ),
-"transitions": PoolRealArray( 1, 1, 1, 1 ),
-"update": 0,
-"values": [ Vector3( -1.942, 0.355, 0.81 ), Vector3( -1.942, 0.355, 0.867931 ), Vector3( -1.942, 0.355, 1.29276 ), Vector3( -1.942, 0.355, 1.29276 ) ]
-}
-tracks/1/type = "value"
-tracks/1/path = NodePath("Spatials/F1_WShadow_RR:translation")
-tracks/1/interp = 2
-tracks/1/loop_wrap = true
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/keys = {
-"times": PoolRealArray( 0, 0.35, 1.2, 1.5 ),
-"transitions": PoolRealArray( 1, 1, 1, 1 ),
-"update": 0,
-"values": [ Vector3( -1.942, -0.005, 0.81 ), Vector3( -1.942, -0.005, 0.867931 ), Vector3( -1.942, -0.005, 1.29276 ), Vector3( -1.942, -0.005, 1.29276 ) ]
-}
-tracks/2/type = "value"
-tracks/2/path = NodePath("Spatials/F1_Band_RR:translation")
-tracks/2/interp = 2
-tracks/2/loop_wrap = true
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/keys = {
-"times": PoolRealArray( 0, 0.35, 1.2, 1.5 ),
-"transitions": PoolRealArray( 1, 1, 1, 1 ),
-"update": 0,
-"values": [ Vector3( -1.942, 0.355, 0.81 ), Vector3( -1.942, 0.355, 0.867931 ), Vector3( -1.942, 0.355, 1.29276 ), Vector3( -1.942, 0.355, 1.29276 ) ]
-}
 
 [sub_resource type="Animation" id=16]
 length = 1.5
@@ -363,7 +243,7 @@ extents = Vector3( 0.2, 0.2, 0.1 )
 
 [ext_resource path="res://Ego/P911/Empty.tres" type="ArrayMesh" id=236]
 [ext_resource path="res://Ego/P911/EmptyBrake.tscn" type="PackedScene" id=237]
-[ext_resource path="res://Ego/P911/P911VisualFull.scn" type="PackedScene" id=238]
+[ext_resource path="res://Ego/P911/P911VisualDynamic.tscn" type="PackedScene" id=238]
 
 
 
@@ -375,7 +255,7 @@ transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0
 script = ExtResource( 58 )
 has_perf_brakes = true
 has_us_plate = true
-wheel_model_path_override = "res://Ego/P911/P911Wheel.scn"
+wheel_model_path_override = "res://Ego/P911/P911WheelDynamic.tscn"
 wheel_type = 5
 max_skin_alpha = 0.454
 charge_cap_right_original_path = NodePath("Charge_Cap_Right")

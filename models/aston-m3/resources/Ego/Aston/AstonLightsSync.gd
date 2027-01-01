@@ -1,5 +1,5 @@
 extends Spatial
-var mode = "headlight"
+export(String, "headlight", "brake", "turn") var mode = "headlight"
 func _process(delta):
     var on = false
     if mode == "headlight":
