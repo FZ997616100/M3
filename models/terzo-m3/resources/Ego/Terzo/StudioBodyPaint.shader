@@ -5,6 +5,15 @@ float panel_reflection(vec3 ray, vec3 direction, float falloff) {
     return pow(max(dot(ray, direction), 0.0), falloff);
 }
 
+float strip_reflection(vec3 ray, vec3 direction, vec3 strip_axis) {
+    vec3 across_strip = normalize(cross(direction, strip_axis));
+    float offset = dot(ray, across_strip);
+    float distance_squared = offset * offset;
+    float core = exp2(-135.0 * distance_squared);
+    float shoulder = exp2(-22.0 * distance_squared);
+    return panel_reflection(ray, direction, 8.0) * (0.60 * core + 0.40 * shoulder);
+}
+
 void fragment() {
     vec3 view_space = normalize(VIEW);
     vec3 normal_space = faceforward(normalize(NORMAL), -view_space, normalize(NORMAL));
@@ -26,10 +35,24 @@ void fragment() {
     reflections += panel_reflection(reflected, vec3(0.23907, 0.91355, -0.32906), 25.0) * vec3(0.28004, 0.26653, 0.23282);
     reflections += panel_reflection(reflected, vec3(0.73907, 0.10453, -0.66547), 11.0) * vec3(0.14879, 0.14023, 0.12070);
     reflections += panel_reflection(reflected, vec3(-0.64358, 0.50000, 0.57948), 58.0) * vec3(0.15839, 0.19093, 0.26157);
-    vec3 paint = base + reflections * (0.78 + 0.22 * grazing);
+    vec3 reflected_paint = reflections * (0.78 + 0.22 * grazing);
+    vec3 paint = base + reflected_paint;
+    float panel_angle = smoothstep(-0.38, 0.73, normal.y + 0.36 * abs(normal.x));
+    float shadow = 1.0 - smoothstep(0.13, 0.37, dot(paint, vec3(0.2126, 0.7152, 0.0722)));
+    vec3 fill = mix(vec3(0.021, 0.023, 0.027), vec3(0.047, 0.049, 0.051), panel_angle);
+    paint += fill * shadow;
+
+    // Elongated studio reflections show the panel curvature as the car turns.
+    vec3 coat = strip_reflection(reflected, normalize(vec3(0.40, 0.90, -0.15)), vec3(0.0, 0.0, 1.0))
+        * vec3(0.195, 0.211, 0.239);
+    coat += strip_reflection(reflected, normalize(vec3(0.70, 0.55, -0.46)), vec3(0.66, -0.24, 0.72))
+        * vec3(0.228, 0.211, 0.178);
+    coat += strip_reflection(reflected, normalize(vec3(-0.68, 0.68, 0.27)), vec3(0.0, 0.0, 1.0))
+        * vec3(0.087, 0.113, 0.140);
+    paint += coat * mix(0.80, 1.13, grazing);
     // A smooth shoulder leaves room for bright reflections without a clipped plateau.
     vec3 above_shoulder = max(paint - vec3(0.34), vec3(0.0));
-    paint -= above_shoulder * above_shoulder / (above_shoulder + vec3(0.14));
+    paint -= above_shoulder * above_shoulder / (above_shoulder + vec3(0.25));
     vec3 linear = mix(paint / 12.92, pow((paint + vec3(0.055)) / 1.055, vec3(2.4)),
         step(vec3(0.04045), paint));
     ALBEDO = OUTPUT_IS_SRGB ? paint : linear;

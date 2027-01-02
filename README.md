@@ -1,8 +1,8 @@
 # Lamborghini Terzo Millennio · Model 3
 
-Lamborghini Terzo Millennio。保留灯光、尾翼和尾厢场景，剪刀门保持关闭。
+Lamborghini Terzo Millennio。左右剪刀门随车门状态独立开合。
 
-此分支提供一个 Intel Atom / MCU2 版本，当前版本为 `2.4-m3.3-test10`。
+此分支提供一个 Intel Atom / MCU2 版本，当前版本为 `2.4-m3.3-test11`。
 
 在 MCU2-Model-Manager 添加订阅时，输入完整地址 `https://github.com/FZ997616100/M3@6t`。
 
@@ -16,10 +16,10 @@ Lamborghini Terzo Millennio。保留灯光、尾翼和尾厢场景，剪刀门�
 
 适配资源及预览源自[上游快照](https://github.com/daaaxie758-sys/tesla-apviz-models/tree/0c60b968f5c57cd2801c3e9b80c02f8006871015)，此分支使用合集中的 Model 3 适配资源。订阅目录遵循[上游格式](https://github.com/DooperJ/tesla-apviz-models/blob/main/docs/format.md)。
 
-订阅卡片保留上游预览图。
+订阅保留上游的 72 张环绕图。大灯、刹车、转向、倒车、车门、后舱和充电盖使用本版模型的状态图。
 
 ## 兼容性试用
 
-车身、四轮和灯光沿用 Model 3 原厂节点，剪刀门保持关闭。实车已确认 `test9` 可正常显示。正后方实拍中，银灰饰条、车标与红色 Y 形装饰光仍与上游预览有差别。
+`test11` 用随视角移动的长条反射表现石墨色漆面的曲面。大灯、日行灯、刹车、左右转向和倒车跟随原厂可视状态。左右剪刀门、后舱和后左侧充电盖沿用原厂动画触发。前舱信号保留原适配的尾翼动作。
 
-`test10` 沿用 `test9` 的车身车漆，分别修正尾部饰条、字标和装饰光的材质。上方红色 Y 形装饰光取自原贴图，下方刹车灯独立跟随原厂信号。已在 Godot 3.2.2 GLES2 与 GLES3 离线检查。新版车机效果待实测。
+Godot 3.2.2 GLES2 与 GLES3 离线检查通过。新版车机效果待实测。

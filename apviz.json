@@ -4,10 +4,10 @@
   {
    "id": "terzo-m3",
    "name": "Lamborghini Terzo Millennio · Model 3",
-   "version": "2.4-m3.3-test10",
+   "version": "2.4-m3.3-test11",
    "author": "SDC PERFORMANCE™ / old-Y 适配",
-   "description": "Lamborghini Terzo Model 3 适配版。石墨色金属漆、可见座舱、碳纤维饰件和橙色轮圈，剪刀门保持关闭。",
-   "changes": "修正尾部银灰饰条与字标亮度，保留原贴图中的红色 Y 形装饰光及独立刹车灯联动。",
+   "description": "石墨色金属漆、可见座舱和橙色轮圈。大灯、刹车、转向、倒车、剪刀门、后舱和充电盖随状态显示。",
+   "changes": "重做车漆反射，接入大灯、日行灯及独立方向灯，修正倒车灯位置，恢复左右剪刀门并加入充电盖动画。",
    "root": "models/terzo-m3/resources",
    "pictures": "models/terzo-m3/preview",
    "requires": {
@@ -21,8 +21,8 @@
    "files": [
     {
      "path": "Ego/3/Model_3.tscn",
-     "size": 41043,
-     "sha256": "dfa250702e3475da5c8434774ab2d10d14e3a958f2c8f7b575b491fe91000959"
+     "size": 43748,
+     "sha256": "96bc1dba42a8b383893acec56d09bea28508cd9bb40d3c38589c792c427f1112"
     },
     {
      "path": "Ego/Terzo/BASE.material",
@@ -281,8 +281,8 @@
     },
     {
      "path": "Ego/Terzo/NativeWheel.gd",
-     "size": 2627,
-     "sha256": "b0e20c6d8df7cb96f29389d80c34454598e5dc422eebd27f9c74cf537e057765"
+     "size": 2594,
+     "sha256": "f3d071824e7c89ba26109e0de51e2121ad330dc97002cbe7f352dd0303efc857"
     },
     {
      "path": "Ego/Terzo/NativeWheel.tscn",
@@ -311,8 +311,8 @@
     },
     {
      "path": "Ego/Terzo/StudioBodyPaint.shader",
-     "size": 2248,
-     "sha256": "8e4c4305d12e25a449f5ff0b434d461aa61766dfb78f06ea110f4366cd51da25"
+     "size": 3529,
+     "sha256": "1b7b7f3faabb2b1f6ddf321b1a9d77de56f20dd375e9b968c46a5709de7f4984"
     },
     {
      "path": "Ego/Terzo/TerzoBodyMesh.mesh",
@@ -335,9 +335,29 @@
      "sha256": "80d25e42f5625a44d5678ab8c01f6d29c0b65a3217e3d697e4aeafee29abd65a"
     },
     {
+     "path": "Ego/Terzo/TerzoFrontLamps.tscn",
+     "size": 197086,
+     "sha256": "987702d09a0e1db34af95a4ffcdcdacb2342582ef8472aa607ee06154363b943"
+    },
+    {
+     "path": "Ego/Terzo/TerzoLampModes.gd",
+     "size": 3047,
+     "sha256": "e1e2b316405f849e83571e0f6651a2f7f7c3e17bb3b3034ef2cf352b3f4b08ac"
+    },
+    {
      "path": "Ego/Terzo/TerzoLightsSync.gd",
      "size": 829,
      "sha256": "9c9a2d0d1993023898f4ab915104b33be2f185ca8b8f0218ffede14386e6d9ed"
+    },
+    {
+     "path": "Ego/Terzo/TerzoRearLamps.tscn",
+     "size": 3874,
+     "sha256": "8828fb40cc7f9e5eabd3737951fd3d2f31880b70eda8726448960038ce337d90"
+    },
+    {
+     "path": "Ego/Terzo/TerzoRearReverse.tscn",
+     "size": 2017,
+     "sha256": "750a8926b7ffc4d9e3c90a072adae4eda2c948375510ed4d9cb9927546e22cac"
     },
     {
      "path": "Ego/Terzo/TerzoReverseLights.scn",
@@ -884,14 +904,54 @@
     ],
     "shots": [
      {
+      "title": "大灯",
+      "path": "models/terzo-m3/preview/shot_lights.jpg",
+      "size": 62495,
+      "sha256": "bb69262d46a9b132d80c60b67951d1404702c7dcaf70c26d3b37252db1d7048c"
+     },
+     {
       "title": "刹车",
       "path": "models/terzo-m3/preview/shot_brake.jpg",
-      "size": 37803,
-      "sha256": "c548fd0d11f0ffc31e7c081a82139f96d16afdfb0649455e8dc63d282c7f8512"
+      "size": 55163,
+      "sha256": "9b32ff8d068acbe4f147f7c0d9189956be7a7b4599c1a110cbf924cd743c4bc3"
+     },
+     {
+      "title": "转向",
+      "path": "models/terzo-m3/preview/shot_turn.jpg",
+      "size": 59358,
+      "sha256": "aea652ab83090c5e35a1b04997fffadb528322fe3d254ca695018268c623bb09"
+     },
+     {
+      "title": "倒车",
+      "path": "models/terzo-m3/preview/shot_reverse.jpg",
+      "size": 51211,
+      "sha256": "b19c6418a84423e1bf2c33e88cf680d345f806ef3c56e56c56ac3204caf94baa"
+     },
+     {
+      "title": "车门",
+      "path": "models/terzo-m3/preview/shot_doors.jpg",
+      "size": 55745,
+      "sha256": "d8a5a37c763f341be6fcb212199aac24d8cfc988f6504fd892b80c27911ac005"
+     },
+     {
+      "title": "后舱",
+      "path": "models/terzo-m3/preview/shot_flaps.jpg",
+      "size": 59100,
+      "sha256": "738e502c9a2d030933daa170f434d8caa3756e1a670a64205252e35dfb82ed23"
+     },
+     {
+      "title": "充电盖",
+      "path": "models/terzo-m3/preview/shot_charge.jpg",
+      "size": 85142,
+      "sha256": "fedab3b5d9316ad49331cab86249b86e7e838df0db9f4988e2e72f2363da3b11"
      }
     ]
    },
-   "download_size": 8487220
+   "download_size": 8892769,
+   "shot_titles": {
+    "shot_flaps": "后舱",
+    "shot_charge": "充电盖"
+   }
   }
  ]
 }

@@ -1,0 +1,108 @@
+[gd_scene load_steps=9 format=2]
+
+[sub_resource type="SpatialMaterial" id=1]
+flags_unshaded = true
+params_cull_mode = 2
+albedo_color = Color( 1, 0.54, 0.016, 1 )
+
+[sub_resource type="ArrayMesh" id=2]
+surfaces/0 = {
+"aabb": AABB( -2.164, 0.669, -0.784, 0.0929999, 0.02, 0.16401 ),
+"array_data": PoolByteArray( 250, 126, 10, 192, 177, 80, 43, 63, 82, 184, 30, 191, 250, 126, 10, 192, 251, 203, 46, 63, 82, 184, 30, 191, 59, 223, 7, 192, 150, 67, 43, 63, 125, 63, 53, 191, 59, 223, 7, 192, 78, 98, 48, 63, 125, 63, 53, 191, 68, 139, 4, 192, 232, 217, 44, 63, 57, 180, 72, 191, 68, 139, 4, 192, 50, 85, 48, 63, 57, 180, 72, 191 ),
+"array_index_data": PoolByteArray(  ),
+"blend_shape_data": [  ],
+"format": 97281,
+"index_count": 0,
+"primitive": 5,
+"skeleton_aabb": [  ],
+"vertex_count": 6
+}
+
+[sub_resource type="SpatialMaterial" id=3]
+flags_unshaded = true
+params_cull_mode = 2
+albedo_color = Color( 1, 0.54, 0.016, 1 )
+
+[sub_resource type="ArrayMesh" id=4]
+surfaces/0 = {
+"aabb": AABB( -2.164, 0.669, 0.62, 0.0929999, 0.02, 0.164 ),
+"array_data": PoolByteArray( 250, 126, 10, 192, 177, 80, 43, 63, 82, 184, 30, 63, 250, 126, 10, 192, 251, 203, 46, 63, 82, 184, 30, 63, 59, 223, 7, 192, 150, 67, 43, 63, 125, 63, 53, 63, 59, 223, 7, 192, 78, 98, 48, 63, 125, 63, 53, 63, 68, 139, 4, 192, 232, 217, 44, 63, 57, 180, 72, 63, 68, 139, 4, 192, 50, 85, 48, 63, 57, 180, 72, 63 ),
+"array_index_data": PoolByteArray(  ),
+"blend_shape_data": [  ],
+"format": 97281,
+"index_count": 0,
+"primitive": 5,
+"skeleton_aabb": [  ],
+"vertex_count": 6
+}
+
+[sub_resource type="SpatialMaterial" id=5]
+flags_unshaded = true
+params_cull_mode = 2
+albedo_color = Color( 0.69, 0.02, 0.036, 1 )
+
+[sub_resource type="ArrayMesh" id=6]
+surfaces/0 = {
+"aabb": AABB( -2.221, 0.661, -0.59, 0.063, 0.016, 0.17501 ),
+"array_data": PoolByteArray( 221, 36, 14, 192, 255, 91, 41, 63, 225, 122, 212, 190, 221, 36, 14, 192, 7, 37, 44, 63, 225, 122, 212, 190, 246, 40, 12, 192, 76, 55, 41, 63, 92, 143, 2, 191, 246, 40, 12, 192, 224, 79, 45, 63, 92, 143, 2, 191, 172, 28, 10, 192, 36, 98, 42, 63, 61, 10, 23, 191, 172, 28, 10, 192, 44, 43, 45, 63, 61, 10, 23, 191 ),
+"array_index_data": PoolByteArray(  ),
+"blend_shape_data": [  ],
+"format": 97281,
+"index_count": 0,
+"primitive": 5,
+"skeleton_aabb": [  ],
+"vertex_count": 6
+}
+
+[sub_resource type="SpatialMaterial" id=7]
+flags_unshaded = true
+params_cull_mode = 2
+albedo_color = Color( 0.69, 0.02, 0.036, 1 )
+
+[sub_resource type="ArrayMesh" id=8]
+surfaces/0 = {
+"aabb": AABB( -2.221, 0.661, 0.415, 0.063, 0.016, 0.175 ),
+"array_data": PoolByteArray( 221, 36, 14, 192, 255, 91, 41, 63, 225, 122, 212, 62, 221, 36, 14, 192, 7, 37, 44, 63, 225, 122, 212, 62, 246, 40, 12, 192, 76, 55, 41, 63, 92, 143, 2, 63, 246, 40, 12, 192, 224, 79, 45, 63, 92, 143, 2, 63, 172, 28, 10, 192, 36, 98, 42, 63, 61, 10, 23, 63, 172, 28, 10, 192, 44, 43, 45, 63, 61, 10, 23, 63 ),
+"array_index_data": PoolByteArray(  ),
+"blend_shape_data": [  ],
+"format": 97281,
+"index_count": 0,
+"primitive": 5,
+"skeleton_aabb": [  ],
+"vertex_count": 6
+}
+
+[node name="TerzoRearLamps" type="Spatial"]
+
+[node name="LeftTurn" type="Spatial" parent="."]
+visible = false
+
+[node name="Lens" type="MeshInstance" parent="LeftTurn"]
+material_override = SubResource( 1 )
+cast_shadow = 0
+mesh = SubResource( 2 )
+material/0 = null
+
+[node name="RightTurn" type="Spatial" parent="."]
+visible = false
+
+[node name="Lens" type="MeshInstance" parent="RightTurn"]
+material_override = SubResource( 3 )
+cast_shadow = 0
+mesh = SubResource( 4 )
+material/0 = null
+
+[node name="Running" type="Spatial" parent="."]
+visible = false
+
+[node name="Left" type="MeshInstance" parent="Running"]
+material_override = SubResource( 5 )
+cast_shadow = 0
+mesh = SubResource( 6 )
+material/0 = null
+
+[node name="Right" type="MeshInstance" parent="Running"]
+material_override = SubResource( 7 )
+cast_shadow = 0
+mesh = SubResource( 8 )
+material/0 = null

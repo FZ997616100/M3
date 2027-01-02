@@ -23,10 +23,11 @@ const ORANGE_INSERT = {
     "RR": Transform(Vector3(0, 0, 0.40911460), Vector3(0, 0.30816717, 0), Vector3(-0.30816717, 0, 0), Vector3(0.07142472, -0.03247398, 0.64496408)),
 }
 
+const TURN_INPUTS = preload("res://Ego/Terzo/TerzoLampModes.gd").TURN_INPUTS
+
 var orange_accent: MeshInstance
 var base_accent_material: Material
-var left_turn_signal: VisualInstance
-var right_turn_signal: VisualInstance
+var turn_inputs = []
 
 func _ready():
     var socket = get_parent()
@@ -44,16 +45,19 @@ func _ready():
         orange_accent.transform = ORANGE_INSERT[corner]
         orange_accent.visible = true
         base_accent_material = orange_accent.material_override
-        left_turn_signal = socket.get_node_or_null("../../Left_Turn_Signal")
-        right_turn_signal = socket.get_node_or_null("../../Right_Turn_Signal")
+        for path in TURN_INPUTS[corner]:
+            var source = socket.get_node_or_null("../../" + path)
+            if source != null:
+                turn_inputs.append(source)
+                source.connect("visibility_changed", self, "_update_accent")
+        _update_accent()
         $HubFront.visible = not rear
         $HubRear.visible = rear
         return
 
-func _process(_delta):
-    if orange_accent == null:
-        return
-    var signals_on = (left_turn_signal != null and left_turn_signal.visible) or (right_turn_signal != null and right_turn_signal.visible)
-    var accent_material = turn_flash_material if signals_on else base_accent_material
-    if orange_accent.material_override != accent_material:
-        orange_accent.material_override = accent_material
+func _update_accent():
+    for source in turn_inputs:
+        if source.visible:
+            orange_accent.material_override = turn_flash_material
+            return
+    orange_accent.material_override = base_accent_material

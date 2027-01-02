@@ -1,4 +1,4 @@
-[gd_scene load_steps=49 format=2]
+[gd_scene load_steps=57 format=2]
 
 [ext_resource path="res://Ego/3/Objects/Headlights_Projections.obj" type="ArrayMesh" id=22]
 [ext_resource path="res://Ego/3/Objects/Stoplights_Projections.obj" type="ArrayMesh" id=39]
@@ -23,11 +23,14 @@
 [ext_resource path="res://Ego/Terzo/TerzoDoorL.scn" type="PackedScene" id=239]
 [ext_resource path="res://Ego/Terzo/TerzoDoorR.scn" type="PackedScene" id=240]
 [ext_resource path="res://Ego/Terzo/TerzoBrake.scn" type="PackedScene" id=241]
-[ext_resource path="res://Ego/Terzo/TerzoReverseLights.scn" type="PackedScene" id=243]
+[ext_resource path="res://Ego/Terzo/TerzoFrontLamps.tscn" type="PackedScene" id=243]
 [ext_resource path="res://Ego/Terzo/TerzoWing.scn" type="PackedScene" id=244]
 [ext_resource path="res://Ego/Terzo/TerzoTrunk.scn" type="PackedScene" id=245]
 [ext_resource path="res://Ego/Terzo/TerzoBodyMesh.mesh" type="ArrayMesh" id=246]
 [ext_resource path="res://Ego/Terzo/Carosserie.material" type="Material" id=247]
+[ext_resource path="res://Ego/Terzo/TerzoLampModes.gd" type="Script" id=253]
+[ext_resource path="res://Ego/Terzo/TerzoRearReverse.tscn" type="PackedScene" id=254]
+[ext_resource path="res://Ego/Terzo/TerzoRearLamps.tscn" type="PackedScene" id=255]
 
 [sub_resource type="BoxShape" id=3]
 extents = Vector3( 0.534, 0.04, 0.708 )
@@ -73,7 +76,19 @@ tracks/0/keys = {
 "values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, -50 ) ]
 }
 [sub_resource type="Animation" id=10]
-length = 0.01
+length = 1.5
+tracks/0/type = "value"
+tracks/0/path = NodePath("LamboDoorL:rotation_degrees")
+tracks/0/interp = 2
+tracks/0/loop_wrap = false
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.75, 1.5 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, -7, -30 ), Vector3( 0, -11, -63 ) ]
+}
 [sub_resource type="Animation" id=11]
 tracks/0/type = "value"
 tracks/0/path = NodePath("Door_LF_Spatial/Door_LF_Mirror_Spatial:rotation_degrees")
@@ -91,7 +106,19 @@ tracks/0/keys = {
 [sub_resource type="Animation" id=12]
 length = 0.01
 [sub_resource type="Animation" id=13]
-length = 0.01
+length = 1.5
+tracks/0/type = "value"
+tracks/0/path = NodePath("LamboDoorR:rotation_degrees")
+tracks/0/interp = 2
+tracks/0/loop_wrap = false
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.75, 1.5 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 7, -30 ), Vector3( 0, 11, -63 ) ]
+}
 [sub_resource type="Animation" id=14]
 tracks/0/type = "value"
 tracks/0/path = NodePath("Door_RF_Spatial/Door_RF_Mirror_Spatial:rotation_degrees")
@@ -228,13 +255,43 @@ tracks/0/keys = {
 "times": PoolRealArray( 0, 1.5 ),
 "transitions": PoolRealArray( 1, 1 ),
 "update": 0,
-"values": [ Vector3( 0, 16.544, 0 ), Vector3( 88.6351, 16.544, 0 ) ]
+"values": [ Vector3( -9, 0, 6.5 ), Vector3( 78, 0, 6.5 ) ]
 }
 
 [sub_resource type="QuadMesh" id=21]
 
 [sub_resource type="BoxShape" id=22]
 extents = Vector3( 0.2, 0.2, 0.1 )
+
+[sub_resource type="CylinderMesh" id=253]
+top_radius = 0.092
+bottom_radius = 0.092
+height = 0.014
+radial_segments = 14
+rings = 0
+
+[sub_resource type="CylinderMesh" id=254]
+top_radius = 0.082
+bottom_radius = 0.082
+height = 0.017
+radial_segments = 14
+rings = 0
+
+[sub_resource type="CylinderMesh" id=255]
+top_radius = 0.054
+bottom_radius = 0.054
+height = 0.006
+radial_segments = 14
+rings = 0
+
+[sub_resource type="SpatialMaterial" id=256]
+albedo_color = Color( 0.25, 0.28, 0.31, 1 )
+metallic = 0.38
+roughness = 0.46
+
+[sub_resource type="SpatialMaterial" id=257]
+albedo_color = Color( 0.045, 0.049, 0.058, 1 )
+roughness = 0.84
 
 [node name="ROOT" type="Spatial"]
 transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0 )
@@ -545,16 +602,35 @@ shape = SubResource( 3 )
 shape = SubResource( 4 )
 
 [node name="Charge_Cap_Spatial" type="Spatial" parent="."]
-transform = Transform( 0.958601, 0, 0.284752, 0, 1, 0, -0.284752, 0, 0.958601, -1.856, 0.966, -0.74 )
+translation = Vector3( -1.88, 0.798, -0.678 )
+rotation = Vector3( -0.15708, 0, 0.113446 )
 
 [node name="Charge_Cap_GLOBAL" type="MeshInstance" parent="Charge_Cap_Spatial"]
-transform = Transform( 0.958601, 0, -0.284752, 0, 1, 0, 0.284752, 0, 0.958601, 1.56845, -0.966, 1.23787 )
-mesh = ExtResource( 236 )
+translation = Vector3( 0, 0.013, -0.083 )
+scale = Vector3( 1, 1, 0.94 )
+mesh = SubResource( 253 )
+material_override = ExtResource( 247 )
 
 [node name="Charge_Cap" type="MeshInstance" parent="Charge_Cap_Spatial"]
-transform = Transform( 0.958601, 0, -0.284752, 0, 1, 0, 0.284752, 0, 0.958601, 1.56845, -0.966, 1.23786 )
+translation = Vector3( 0, 0.013, -0.083 )
+scale = Vector3( 1, 1, 0.94 )
 visible = false
-mesh = ExtResource( 236 )
+mesh = SubResource( 253 )
+material_override = ExtResource( 247 )
+
+[node name="TerzoChargeSocket" type="Spatial" parent="."]
+translation = Vector3( -1.88, 0.786, -0.760 )
+rotation = Vector3( -0.15708, 0, 0.113446 )
+
+[node name="Bezel" type="MeshInstance" parent="TerzoChargeSocket"]
+scale = Vector3( 1, 1, 0.94 )
+mesh = SubResource( 254 )
+material_override = SubResource( 256 )
+
+[node name="Socket" type="MeshInstance" parent="TerzoChargeSocket"]
+translation = Vector3( 0, 0.008, 0 )
+mesh = SubResource( 255 )
+material_override = SubResource( 257 )
 
 [node name="Trunk_Bracket_Main_Spatial" type="Spatial" parent="."]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
@@ -675,8 +751,17 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.81, -1.089, 0 )
 mesh = ExtResource( 236 )
 
-[node name="TerzoReverseLights" parent="." instance=ExtResource( 243 )]
-mode = "reverse"
+[node name="TerzoHeadlamps" parent="." instance=ExtResource( 243 )]
+
+[node name="TerzoReverseLights" parent="." instance=ExtResource( 254 )]
+
+[node name="TerzoRearLamps" parent="." instance=ExtResource( 255 )]
+
+[node name="TerzoLampModes" type="Spatial" parent="."]
+script = ExtResource( 253 )
+
+[node name="BrakeFallback" parent="TerzoLampModes" instance=ExtResource( 241 )]
+visible = false
 
 [node name="TerzoWing" parent="." instance=ExtResource( 244 )]
 
@@ -829,10 +914,10 @@ script = ExtResource( 76 )
 mesh = ExtResource( 236 )
 
 [node name="ChargePort" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.357, 0.88, -0.572 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.88, 0.805, -0.760 )
 
 [node name="F1_ChargerOrigin" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.357, 0.88, -0.572 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.88, 0.805, -0.760 )
 
 [node name="Tween" type="Tween" parent="Spatials"]
 
@@ -913,12 +998,12 @@ visible = false
 mesh = ExtResource( 236 )
 
 [node name="Chargeport_Marker" type="Spatial" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.357, 1, -0.622 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.88, 0.956, -0.760 )
 
 [node name="Chargeport_Static_Collision_Area" type="Area" parent="."]
 
 [node name="CollisionShape" type="CollisionShape" parent="Chargeport_Static_Collision_Area"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.357, 1, -0.622 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.88, 0.805, -0.760 )
 shape = SubResource( 22 )
 
 [node name="Lock_Marker" type="Spatial" parent="."]
@@ -987,6 +1072,14 @@ mesh = ExtResource( 236 )
 
 [node name="AstonVisual" parent="." instance=ExtResource( 238 )]
 
-[node name="LamboDoorL" parent="." instance=ExtResource( 239 )]
-[node name="LamboDoorR" parent="." instance=ExtResource( 240 )]
+[node name="LamboDoorL" type="Spatial" parent="."]
+translation = Vector3( 1.06, 0.62, -0.719 )
+
+[node name="DoorGeometry" parent="LamboDoorL" instance=ExtResource( 239 )]
+translation = Vector3( 0.08576, 0.368794, 0.181418 )
+[node name="LamboDoorR" type="Spatial" parent="."]
+translation = Vector3( 1.06, 0.62, 0.735 )
+
+[node name="DoorGeometry" parent="LamboDoorR" instance=ExtResource( 240 )]
+translation = Vector3( 0.08576, 0.368794, -0.179933 )
 [node name="TerzoBrake" parent="Brake_Lights_Center" instance=ExtResource( 241 )]
