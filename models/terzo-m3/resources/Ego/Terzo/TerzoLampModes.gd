@@ -17,11 +17,13 @@ const BRAKE_INPUTS = [
 ]
 const MAIN_LAMP = preload("res://Ego/Terzo/reverse_on_Lumire_blanche.material")
 const UNLIT_LAMP = preload("res://Ego/Terzo/reverse_off_Lumire_blanche.material")
+const GROUND_SPILL = preload("res://Ego/Terzo/GroundSpill.gd")
 
 onready var car = get_parent()
 onready var headlamps = car.get_node("TerzoHeadlamps")
 onready var reverse_lamps = car.get_node("TerzoReverseLights")
 onready var rear_lamps = car.get_node("TerzoRearLamps")
+onready var ground_spill = GROUND_SPILL.new()
 var daytime_lamp = SpatialMaterial.new()
 var amber_lamp = SpatialMaterial.new()
 
@@ -30,6 +32,8 @@ func _ready():
     daytime_lamp.albedo_color = Color(0.56, 0.75, 0.81)
     amber_lamp.flags_unshaded = true
     amber_lamp.albedo_color = Color(1.0, 0.49, 0.013)
+    ground_spill.name = "GroundSpill"
+    add_child(ground_spill)
     var inputs = HEAD_INPUTS + DRL_INPUTS + REAR_INPUTS + REVERSE_INPUTS + BRAKE_INPUTS + ["Brake_Lights_Center"]
     for corner in TURN_INPUTS:
         for path in TURN_INPUTS[corner]:
@@ -52,13 +56,20 @@ func _update_lamps():
         main_lens = MAIN_LAMP
     elif _any_active(DRL_INPUTS):
         main_lens = daytime_lamp
-    headlamps.get_node("Left").material_override = amber_lamp if _any_active(TURN_INPUTS["LF"]) else main_lens
-    headlamps.get_node("Right").material_override = amber_lamp if _any_active(TURN_INPUTS["RF"]) else main_lens
+    var turn = {}
+    for corner in TURN_INPUTS:
+        turn[corner] = _any_active(TURN_INPUTS[corner])
+    headlamps.get_node("Left").material_override = amber_lamp if turn["LF"] else main_lens
+    headlamps.get_node("Right").material_override = amber_lamp if turn["RF"] else main_lens
 
     var reversing = _any_active(REVERSE_INPUTS)
+    var tail_on = headlights or _any_active(REAR_INPUTS)
+    var central_brake = car.get_node("Brake_Lights_Center").visible
+    var alternate_brake = _any_active(BRAKE_INPUTS)
     reverse_lamps.get_node("OnLights").visible = reversing
     reverse_lamps.get_node("OffLights").visible = not reversing
-    rear_lamps.get_node("Running").visible = headlights or _any_active(REAR_INPUTS)
-    rear_lamps.get_node("LeftTurn").visible = _any_active(TURN_INPUTS["LR"])
-    rear_lamps.get_node("RightTurn").visible = _any_active(TURN_INPUTS["RR"])
-    $BrakeFallback.visible = not car.get_node("Brake_Lights_Center").visible and _any_active(BRAKE_INPUTS)
+    rear_lamps.get_node("Running").visible = tail_on
+    rear_lamps.get_node("LeftTurn").visible = turn["LR"]
+    rear_lamps.get_node("RightTurn").visible = turn["RR"]
+    $BrakeFallback.visible = not central_brake and alternate_brake
+    ground_spill.set_states(headlights, tail_on, central_brake or alternate_brake, reversing, turn)

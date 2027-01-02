@@ -62,10 +62,12 @@ void fragment() {
         * vec3(0.087, 0.113, 0.140);
     vec3 softbox = texture(studio_reflection, reflection_uv(reflected)).rgb;
     paint += coat * mix(0.51, 0.77, grazing);
-    paint += softbox * mix(0.273, 0.384, grazing);
+    float emitter = max(softbox.r, max(softbox.g, softbox.b));
+    float polished_peak = smoothstep(0.09, 0.65, emitter);
+    paint += softbox * mix(0.34, 0.78, polished_peak) * mix(0.79, 1.19, grazing);
     // A smooth shoulder leaves room for bright reflections without a clipped plateau.
-    vec3 above_shoulder = max(paint - vec3(0.34), vec3(0.0));
-    paint -= above_shoulder * above_shoulder / (above_shoulder + vec3(0.25));
+    vec3 above_shoulder = max(paint - vec3(0.355), vec3(0.0));
+    paint -= above_shoulder * above_shoulder / (above_shoulder + vec3(0.35));
     vec3 linear = mix(paint / 12.92, pow((paint + vec3(0.055)) / 1.055, vec3(2.4)),
         step(vec3(0.04045), paint));
     ALBEDO = OUTPUT_IS_SRGB ? paint : linear;
