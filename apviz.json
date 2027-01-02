@@ -4,10 +4,10 @@
   {
    "id": "terzo-m3",
    "name": "Lamborghini Terzo Millennio · Model 3",
-   "version": "2.4-m3.3-test9",
+   "version": "2.4-m3.3-test10",
    "author": "SDC PERFORMANCE™ / old-Y 适配",
    "description": "Lamborghini Terzo Model 3 适配版。石墨色金属漆、可见座舱、碳纤维饰件和橙色轮圈，剪刀门保持关闭。",
-   "changes": "参考上游多角度预览重新校准车身金属反光，改善局部高光和亮暗过渡。",
+   "changes": "修正尾部银灰饰条与字标亮度，保留原贴图中的红色 Y 形装饰光及独立刹车灯联动。",
    "root": "models/terzo-m3/resources",
    "pictures": "models/terzo-m3/preview",
    "requires": {
@@ -121,13 +121,13 @@
     },
     {
      "path": "Ego/Terzo/Material_002.material",
-     "size": 1869,
-     "sha256": "eb34c7f8de344db57a9bd02ec48f3976a5c35e0db40c593a44faeb493a482d0d"
+     "size": 1389,
+     "sha256": "f8dd7b6b9f07c49483ef03c6494f65a1f5e856ef67061981f889f8e84e6bba60"
     },
     {
      "path": "Ego/Terzo/Material_003.material",
-     "size": 1624,
-     "sha256": "90e11afe8f879ed7974873a132034824ef1c9ceca8ba4980cc60f4ffb27231ce"
+     "size": 449,
+     "sha256": "3a6a51be73c6ef982d540184438a80fcb773bbb9b4379ab64c6ae25ccc706a56"
     },
     {
      "path": "Ego/Terzo/Material_017.material",
@@ -300,6 +300,11 @@
      "sha256": "519c6faca02f38dc1f8d2c1b67506b5889bc135619369b33477f28e7cb24279f"
     },
     {
+     "path": "Ego/Terzo/RearTrim.shader",
+     "size": 1150,
+     "sha256": "caaf2a05ba7cb0c52361bbec7d9fc80801e228890f243bf58184503b10b5d167"
+    },
+    {
      "path": "Ego/Terzo/Rouge.material",
      "size": 1598,
      "sha256": "fe6c39217e3b70dbca28745a387eb1d75d5fc011c3226583515bf7ed0ef0cfb0"
@@ -366,8 +371,8 @@
     },
     {
      "path": "Ego/Terzo/TerzoWithoutShell.tscn",
-     "size": 1709,
-     "sha256": "c0729c8e777b13ca456bfe03a3c576ce215e745e98ac2c2b76dc78e6b723055e"
+     "size": 1938,
+     "sha256": "96932628fbf2cba00ad86992281e18a3360fe97ff049fd8ffa61ad3c1861fb00"
     },
     {
      "path": "Ego/Terzo/TintedGlass.shader",
@@ -886,7 +891,7 @@
      }
     ]
    },
-   "download_size": 8487190
+   "download_size": 8487220
   }
  ]
 }
