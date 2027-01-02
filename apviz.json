@@ -4,10 +4,10 @@
   {
    "id": "terzo-m3",
    "name": "Lamborghini Terzo Millennio · Model 3",
-   "version": "2.4-m3.3-test11",
+   "version": "2.4-m3.3-test12",
    "author": "SDC PERFORMANCE™ / old-Y 适配",
    "description": "石墨色金属漆、可见座舱和橙色轮圈。大灯、刹车、转向、倒车、剪刀门、后舱和充电盖随状态显示。",
-   "changes": "重做车漆反射，接入大灯、日行灯及独立方向灯，修正倒车灯位置，恢复左右剪刀门并加入充电盖动画。",
+   "changes": "修正剪刀门开启轨迹，侧窗玻璃随门升降，更新车门预览。",
    "root": "models/terzo-m3/resources",
    "pictures": "models/terzo-m3/preview",
    "requires": {
@@ -21,8 +21,8 @@
    "files": [
     {
      "path": "Ego/3/Model_3.tscn",
-     "size": 43748,
-     "sha256": "96bc1dba42a8b383893acec56d09bea28508cd9bb40d3c38589c792c427f1112"
+     "size": 45617,
+     "sha256": "8b43e989cae6b620a2c097b27314771b26e31f8c26a31fea06ce0c93efef5b58"
     },
     {
      "path": "Ego/Terzo/BASE.material",
@@ -60,6 +60,16 @@
      "sha256": "f0387414c395320e3bbdd472de4dd3f8f23d7e0fd96cb566f5dc788406cd5787"
     },
     {
+     "path": "Ego/Terzo/DoorSideGlassL.mesh",
+     "size": 3614,
+     "sha256": "41ef5adf34792cc6e22c0559e8e2d794a1a75011fd36057f84960cabde5e01e3"
+    },
+    {
+     "path": "Ego/Terzo/DoorSideGlassR.mesh",
+     "size": 3614,
+     "sha256": "2688426de9c90e3b417654b38d21b5559049487725af8abad59370feed5f6322"
+    },
+    {
      "path": "Ego/Terzo/Empty.tres",
      "size": 765,
      "sha256": "ba25e826889efcabd0ef81ca33d1c5c5d6f07eb935acb7e9eb23848845044423"
@@ -78,6 +88,11 @@
      "path": "Ego/Terzo/Fer_001.material",
      "size": 1614,
      "sha256": "395c0f90fbf8b6dd6cdb141a60fc334112db423cfe25b80ff980805d58dcf6ab"
+    },
+    {
+     "path": "Ego/Terzo/FixedCanopy.mesh",
+     "size": 31526,
+     "sha256": "acc9926e20394a9921dd0dd75dfd7417be7fbda52e7a78a9e23ab35f084d68df"
     },
     {
      "path": "Ego/Terzo/GraphitePaint.shader",
@@ -391,8 +406,8 @@
     },
     {
      "path": "Ego/Terzo/TerzoWithoutShell.tscn",
-     "size": 1938,
-     "sha256": "96932628fbf2cba00ad86992281e18a3360fe97ff049fd8ffa61ad3c1861fb00"
+     "size": 2088,
+     "sha256": "d09a423685197263055e5cfcbd3e88ad166838db449c8d187d5a4532c2975ad3"
     },
     {
      "path": "Ego/Terzo/TintedGlass.shader",
@@ -930,8 +945,8 @@
      {
       "title": "车门",
       "path": "models/terzo-m3/preview/shot_doors.jpg",
-      "size": 55745,
-      "sha256": "d8a5a37c763f341be6fcb212199aac24d8cfc988f6504fd892b80c27911ac005"
+      "size": 56220,
+      "sha256": "b0e3dd63724358aab3a732fb64d7437c38ea02f930405f898697d590f5a767d4"
      },
      {
       "title": "后舱",
@@ -947,7 +962,7 @@
      }
     ]
    },
-   "download_size": 8892769,
+   "download_size": 8917261,
    "shot_titles": {
     "shot_flaps": "后舱",
     "shot_charge": "充电盖"

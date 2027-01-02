@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=2]
+[gd_scene load_steps=5 format=2]
 
 [ext_resource path="res://Ego/Terzo/TerzoVisual.scn" type="PackedScene" id=1]
 
 [ext_resource path="res://Ego/Terzo/RearTrim.shader" type="Shader" id=2]
+[ext_resource path="res://Ego/Terzo/FixedCanopy.mesh" type="ArrayMesh" id=3]
 
 [sub_resource type="ShaderMaterial" id=1]
 shader = ExtResource( 2 )
@@ -11,6 +12,9 @@ shader = ExtResource( 2 )
 
 [node name="BodyPart_20" parent="." index="20"]
 material_override = SubResource( 1 )
+
+[node name="BodyPart_57" parent="." index="57"]
+mesh = ExtResource( 3 )
 
 [node name="BodyPart_11" parent="." index="11"]
 visible = false

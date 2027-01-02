@@ -1,4 +1,4 @@
-[gd_scene load_steps=57 format=2]
+[gd_scene load_steps=59 format=2]
 
 [ext_resource path="res://Ego/3/Objects/Headlights_Projections.obj" type="ArrayMesh" id=22]
 [ext_resource path="res://Ego/3/Objects/Stoplights_Projections.obj" type="ArrayMesh" id=39]
@@ -31,6 +31,8 @@
 [ext_resource path="res://Ego/Terzo/TerzoLampModes.gd" type="Script" id=253]
 [ext_resource path="res://Ego/Terzo/TerzoRearReverse.tscn" type="PackedScene" id=254]
 [ext_resource path="res://Ego/Terzo/TerzoRearLamps.tscn" type="PackedScene" id=255]
+[ext_resource path="res://Ego/Terzo/DoorSideGlassL.mesh" type="ArrayMesh" id=256]
+[ext_resource path="res://Ego/Terzo/DoorSideGlassR.mesh" type="ArrayMesh" id=257]
 
 [sub_resource type="BoxShape" id=3]
 extents = Vector3( 0.534, 0.04, 0.708 )
@@ -84,10 +86,22 @@ tracks/0/loop_wrap = false
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0, 0.75, 1.5 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PoolRealArray( 0, 0.07, 0.18, 0.39, 0.75, 1.5 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1 ),
 "update": 0,
-"values": [ Vector3( 0, 0, 0 ), Vector3( 0, -7, -30 ), Vector3( 0, -11, -63 ) ]
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, -9, -7 ), Vector3( 0, -14, -18 ), Vector3( 0, -18, -36 ), Vector3( 0, -18, -54 ), Vector3( 0, -18, -63 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("LamboDoorL:translation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = false
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.07, 0.18, 0.39, 0.75, 1.5 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector3( 1.06, 0.62, -0.719 ), Vector3( 1.046, 0.658, -0.784 ), Vector3( 1.035, 0.691, -0.810 ), Vector3( 1.02, 0.703, -0.810 ), Vector3( 1.02, 0.700, -0.808 ), Vector3( 1.01, 0.681, -0.794 ) ]
 }
 [sub_resource type="Animation" id=11]
 tracks/0/type = "value"
@@ -114,10 +128,22 @@ tracks/0/loop_wrap = false
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0, 0.75, 1.5 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PoolRealArray( 0, 0.07, 0.18, 0.39, 0.75, 1.5 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1 ),
 "update": 0,
-"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 7, -30 ), Vector3( 0, 11, -63 ) ]
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 9, -7 ), Vector3( 0, 14, -18 ), Vector3( 0, 18, -36 ), Vector3( 0, 18, -54 ), Vector3( 0, 18, -63 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("LamboDoorR:translation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = false
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.07, 0.18, 0.39, 0.75, 1.5 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector3( 1.06, 0.62, 0.735 ), Vector3( 1.046, 0.658, 0.805 ), Vector3( 1.035, 0.691, 0.836 ), Vector3( 1.02, 0.703, 0.836 ), Vector3( 1.02, 0.700, 0.834 ), Vector3( 1.01, 0.681, 0.817 ) ]
 }
 [sub_resource type="Animation" id=14]
 tracks/0/type = "value"
@@ -1077,9 +1103,17 @@ translation = Vector3( 1.06, 0.62, -0.719 )
 
 [node name="DoorGeometry" parent="LamboDoorL" instance=ExtResource( 239 )]
 translation = Vector3( 0.08576, 0.368794, 0.181418 )
+
+[node name="SideGlass" type="MeshInstance" parent="LamboDoorL"]
+transform = Transform( -3.23603864e-08, 0, -0.301631749, 0, 0.301631749, 0, 0.301631749, 0, -3.23603864e-08, -1.38809860, 0.135387540, 1.21143997 )
+mesh = ExtResource( 256 )
 [node name="LamboDoorR" type="Spatial" parent="."]
 translation = Vector3( 1.06, 0.62, 0.735 )
 
 [node name="DoorGeometry" parent="LamboDoorR" instance=ExtResource( 240 )]
 translation = Vector3( 0.08576, 0.368794, -0.179933 )
+
+[node name="SideGlass" type="MeshInstance" parent="LamboDoorR"]
+transform = Transform( -3.23603864e-08, 0, -0.301631749, 0, 0.301631749, 0, 0.301631749, 0, -3.23603864e-08, -1.38809860, 0.135387540, -0.242560029 )
+mesh = ExtResource( 257 )
 [node name="TerzoBrake" parent="Brake_Lights_Center" instance=ExtResource( 241 )]

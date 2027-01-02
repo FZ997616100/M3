@@ -2,7 +2,7 @@
 
 Lamborghini Terzo Millennio。左右剪刀门随车门状态独立开合。
 
-此分支提供一个 Intel Atom / MCU2 版本，当前版本为 `2.4-m3.3-test11`。
+此分支提供一个 Intel Atom / MCU2 版本，当前版本为 `2.4-m3.3-test12`。
 
 在 MCU2-Model-Manager 添加订阅时，输入完整地址 `https://github.com/FZ997616100/M3@6t`。
 
@@ -21,5 +21,7 @@ Lamborghini Terzo Millennio。左右剪刀门随车门状态独立开合。
 ## 兼容性试用
 
 `test11` 用随视角移动的长条反射表现石墨色漆面的曲面。大灯、日行灯、刹车、左右转向和倒车跟随原厂可视状态。左右剪刀门、后舱和后左侧充电盖沿用原厂动画触发。前舱信号保留原适配的尾翼动作。
+
+`test12` 调整剪刀门开启轨迹，并让左右侧窗随门开合。车门预览取自本版模型。
 
 Godot 3.2.2 GLES2 与 GLES3 离线检查通过。新版车机效果待实测。
