@@ -4,10 +4,10 @@
   {
    "id": "terzo-m3",
    "name": "Lamborghini Terzo Millennio · Model 3",
-   "version": "2.4-m3.3-test7",
+   "version": "2.4-m3.3-test8",
    "author": "SDC PERFORMANCE™ / old-Y 适配",
-   "description": "Lamborghini Terzo Model 3 适配版。石墨色金属漆、深色玻璃和橙色轮圈，剪刀门保持关闭。",
-   "changes": "根据车机同屏对比，柔化车漆反射并减轻偏金的亮斑，给深色玻璃加上轻微反光。",
+   "description": "Lamborghini Terzo Model 3 适配版。石墨色车漆、可见座舱、碳纤维饰件和橙色轮圈，剪刀门保持关闭。",
+   "changes": "修复 GLES2 风挡遮挡座舱，恢复碳纤维和黑色饰件的受光层次，重做车漆漫反射及高光。",
    "root": "models/terzo-m3/resources",
    "pictures": "models/terzo-m3/preview",
    "requires": {
@@ -36,8 +36,8 @@
     },
     {
      "path": "Ego/Terzo/Blanck.material",
-     "size": 1371,
-     "sha256": "d95fe959f198b5f1d96233002c3f9c348d5280189687e558bfccdc476cead7b5"
+     "size": 681,
+     "sha256": "d61658b308ff22cbb379dc87d7bce9d62f540bdc93df82dd3f029d8b35681255"
     },
     {
      "path": "Ego/Terzo/BrakeRed.material",
@@ -46,8 +46,8 @@
     },
     {
      "path": "Ego/Terzo/CARBONE.material",
-     "size": 1374,
-     "sha256": "be4fe25792fb3e647031e9a1c7897d0ca9624171ee55f3a92472e92f0d5067e6"
+     "size": 682,
+     "sha256": "d1bc7692c591ceccd8a8e8844da04ee16985dd72a3e44682ad410207f36cff17"
     },
     {
      "path": "Ego/Terzo/Carosserie.material",
@@ -56,8 +56,8 @@
     },
     {
      "path": "Ego/Terzo/ClearcoatPaint.shader",
-     "size": 1555,
-     "sha256": "a539f52b33a29f92e39251747689c4fb77ae7c5f8e387452f35ae92b949b9264"
+     "size": 3211,
+     "sha256": "f0387414c395320e3bbdd472de4dd3f8f23d7e0fd96cb566f5dc788406cd5787"
     },
     {
      "path": "Ego/Terzo/Empty.tres",
@@ -206,18 +206,18 @@
     },
     {
      "path": "Ego/Terzo/Material_038.material",
-     "size": 1624,
-     "sha256": "aa3f0d7d949bece19699f6348c4d29f1ed1f73a9547e1bae9b770f6af4bdf314"
+     "size": 606,
+     "sha256": "9ac5f8d017dee1b35177025f35bf46b667ab924c0b16fbe7877f36a342336d79"
     },
     {
      "path": "Ego/Terzo/Material_039.material",
-     "size": 1624,
-     "sha256": "6b0fd3dfa8889b14ffc2aa98e7c1c284bc014663428c1ff3bb6edd7985dbf97a"
+     "size": 606,
+     "sha256": "8c5fedb0d56c8f113f584e0b69078ed2fc82fb0fc95685c310d533882a05f3ae"
     },
     {
      "path": "Ego/Terzo/Material_040.material",
-     "size": 1624,
-     "sha256": "94c6b5f031b5d0fa0cc372ccaeb89e990b32a280ce2df7ebec861aab24b92fbf"
+     "size": 606,
+     "sha256": "80cfb01d065090c5a43f266ecb384d881d70656b164e4d188451186a0748ee16"
     },
     {
      "path": "Ego/Terzo/Material_041.material",
@@ -366,8 +366,8 @@
     },
     {
      "path": "Ego/Terzo/TintedGlass.shader",
-     "size": 681,
-     "sha256": "d59075b9d918de08e9150e99162f7093c57f5b6c45a379c5408978c3561739ba"
+     "size": 904,
+     "sha256": "5c64306442b5856dcb023a4737ef82a70e6a92652b8316484b3502c8e1318cd7"
     },
     {
      "path": "Ego/Terzo/Tire.material",
@@ -881,7 +881,7 @@
      }
     ]
    },
-   "download_size": 8487393
+   "download_size": 8486269
   }
  ]
 }
