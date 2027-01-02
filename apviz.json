@@ -4,10 +4,10 @@
   {
    "id": "terzo-m3",
    "name": "Lamborghini Terzo Millennio · Model 3",
-   "version": "2.4-m3.3-test12",
+   "version": "2.4-m3.3-test13",
    "author": "SDC PERFORMANCE™ / old-Y 适配",
    "description": "石墨色金属漆、可见座舱和橙色轮圈。大灯、刹车、转向、倒车、剪刀门、后舱和充电盖随状态显示。",
-   "changes": "修正剪刀门开启轨迹，侧窗玻璃随门升降，更新车门预览。",
+   "changes": "细化车漆、玻璃和碳纤维反射。调整后舱、充电盖开合及尾灯位置，更新七张模式预览。",
    "root": "models/terzo-m3/resources",
    "pictures": "models/terzo-m3/preview",
    "requires": {
@@ -21,8 +21,8 @@
    "files": [
     {
      "path": "Ego/3/Model_3.tscn",
-     "size": 45617,
-     "sha256": "8b43e989cae6b620a2c097b27314771b26e31f8c26a31fea06ce0c93efef5b58"
+     "size": 46366,
+     "sha256": "110f58d7ddc18a33e2e5a898c6f63faaf76bf66f2e676c9b15503d010122240e"
     },
     {
      "path": "Ego/Terzo/BASE.material",
@@ -46,13 +46,18 @@
     },
     {
      "path": "Ego/Terzo/CARBONE.material",
-     "size": 682,
-     "sha256": "d1bc7692c591ceccd8a8e8844da04ee16985dd72a3e44682ad410207f36cff17"
+     "size": 540,
+     "sha256": "fd8682034e2449ad6e8d2f882ce43fe8946e12c6add5ff3ead4b5dc1eafa0e6c"
+    },
+    {
+     "path": "Ego/Terzo/CarbonWeave.res",
+     "size": 409805,
+     "sha256": "c843a73fa717a5168709174f54008f09bb54fa8077ee273f0f346b3b2191b5d3"
     },
     {
      "path": "Ego/Terzo/Carosserie.material",
-     "size": 352,
-     "sha256": "305f270767bfa5b4a8442c297947deffad1fe3cfa5f3bd8ec35788e3518e65b6"
+     "size": 527,
+     "sha256": "c8a85192614a4c69420e022a3f592868aa7d68d7694ad8e244181b2235548d4b"
     },
     {
      "path": "Ego/Terzo/ClearcoatPaint.shader",
@@ -326,8 +331,18 @@
     },
     {
      "path": "Ego/Terzo/StudioBodyPaint.shader",
-     "size": 3529,
-     "sha256": "1b7b7f3faabb2b1f6ddf321b1a9d77de56f20dd375e9b968c46a5709de7f4984"
+     "size": 3959,
+     "sha256": "d9b117770f8bce2fa77b74af8fc05940a237bd33c42cde24d521d53df7232409"
+    },
+    {
+     "path": "Ego/Terzo/StudioCarbon.shader",
+     "size": 1440,
+     "sha256": "342906612a9934d380a995f44f071fd6943a37c810ba50ed795a4818c52b51db"
+    },
+    {
+     "path": "Ego/Terzo/StudioReflection.res",
+     "size": 79786,
+     "sha256": "4d6bb6c30e334763996b08e4603626f980222d40ffba7cc4d22fd72c498a6ff1"
     },
     {
      "path": "Ego/Terzo/TerzoBodyMesh.mesh",
@@ -366,13 +381,13 @@
     },
     {
      "path": "Ego/Terzo/TerzoRearLamps.tscn",
-     "size": 3874,
-     "sha256": "8828fb40cc7f9e5eabd3737951fd3d2f31880b70eda8726448960038ce337d90"
+     "size": 3893,
+     "sha256": "0c0f37e3332f893d314270e67b9f42dd1219512fb6502cfbf6c5f011ae939cf2"
     },
     {
      "path": "Ego/Terzo/TerzoRearReverse.tscn",
-     "size": 2017,
-     "sha256": "750a8926b7ffc4d9e3c90a072adae4eda2c948375510ed4d9cb9927546e22cac"
+     "size": 2031,
+     "sha256": "4074f812825e385c4ab73bf568bf2d00b3013c32affde389207187fc840ba24b"
     },
     {
      "path": "Ego/Terzo/TerzoReverseLights.scn",
@@ -411,8 +426,8 @@
     },
     {
      "path": "Ego/Terzo/TintedGlass.shader",
-     "size": 904,
-     "sha256": "5c64306442b5856dcb023a4737ef82a70e6a92652b8316484b3502c8e1318cd7"
+     "size": 1343,
+     "sha256": "c4440f9295dbdba620fdcd98bb7e9b56dbe68f97ece1aa7fa78ce77d668bed60"
     },
     {
      "path": "Ego/Terzo/Tire.material",
@@ -431,8 +446,8 @@
     },
     {
      "path": "Ego/Terzo/Vitres.material",
-     "size": 348,
-     "sha256": "7e84ea386d19e7d6b58277ff557941ad498db51a8382aa6bd828d04da4e79a4f"
+     "size": 474,
+     "sha256": "9fe71f4e0af55852432d971af5c1c8d4cf5b27efc2461315dfa7d41d4395bcbc"
     },
     {
      "path": "Ego/Terzo/Volant_003.material",
@@ -921,48 +936,48 @@
      {
       "title": "大灯",
       "path": "models/terzo-m3/preview/shot_lights.jpg",
-      "size": 62495,
-      "sha256": "bb69262d46a9b132d80c60b67951d1404702c7dcaf70c26d3b37252db1d7048c"
+      "size": 63410,
+      "sha256": "580de0ce3a82369b90ace9d8aaa8ce9dd58811535f99266db8eb6cb87695896b"
      },
      {
       "title": "刹车",
       "path": "models/terzo-m3/preview/shot_brake.jpg",
-      "size": 55163,
-      "sha256": "9b32ff8d068acbe4f147f7c0d9189956be7a7b4599c1a110cbf924cd743c4bc3"
+      "size": 54283,
+      "sha256": "cfb0c6feea01a5536154139f2282bd18f543ac18c9673f97784fa5d68466738c"
      },
      {
       "title": "转向",
       "path": "models/terzo-m3/preview/shot_turn.jpg",
-      "size": 59358,
-      "sha256": "aea652ab83090c5e35a1b04997fffadb528322fe3d254ca695018268c623bb09"
+      "size": 60207,
+      "sha256": "2f6df88e8a0752e47206eb252bcd7663446f0c1d601dbc8641d46729fdd43807"
      },
      {
       "title": "倒车",
       "path": "models/terzo-m3/preview/shot_reverse.jpg",
-      "size": 51211,
-      "sha256": "b19c6418a84423e1bf2c33e88cf680d345f806ef3c56e56c56ac3204caf94baa"
+      "size": 50124,
+      "sha256": "2161aa7f23925d49dfa15b3c240252b4e0e686524e480e2f8de5401741ecec7c"
      },
      {
       "title": "车门",
       "path": "models/terzo-m3/preview/shot_doors.jpg",
-      "size": 56220,
-      "sha256": "b0e3dd63724358aab3a732fb64d7437c38ea02f930405f898697d590f5a767d4"
+      "size": 56912,
+      "sha256": "45d837045ca849207a56c810ae34208493496519c812d105ec583750189dcd29"
      },
      {
       "title": "后舱",
       "path": "models/terzo-m3/preview/shot_flaps.jpg",
-      "size": 59100,
-      "sha256": "738e502c9a2d030933daa170f434d8caa3756e1a670a64205252e35dfb82ed23"
+      "size": 50465,
+      "sha256": "fe4d50e2b0ca3bc200fa5af465a21ad52266354d039395f4a484511823125884"
      },
      {
       "title": "充电盖",
       "path": "models/terzo-m3/preview/shot_charge.jpg",
-      "size": 85142,
-      "sha256": "fedab3b5d9316ad49331cab86249b86e7e838df0db9f4988e2e72f2363da3b11"
+      "size": 86022,
+      "sha256": "9eb7b92ace3c5cbc2327229375b65badf6886cdffb4dee0d3d57e9d246eb8fdb"
      }
     ]
    },
-   "download_size": 8917261,
+   "download_size": 9356366,
    "shot_titles": {
     "shot_flaps": "后舱",
     "shot_charge": "充电盖"

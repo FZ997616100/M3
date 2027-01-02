@@ -1,6 +1,17 @@
 shader_type spatial;
 render_mode unshaded, cull_disabled;
 
+uniform sampler2D studio_reflection : hint_black;
+
+vec2 reflection_uv(vec3 ray) {
+    vec3 octant = ray / dot(abs(ray), vec3(1.0));
+    vec2 uv = octant.xz;
+    if (octant.y < 0.0) {
+        uv = (1.0 - abs(uv.yx)) * mix(vec2(-1.0), vec2(1.0), step(vec2(0.0), uv));
+    }
+    return uv * 0.5 + 0.5;
+}
+
 float panel_reflection(vec3 ray, vec3 direction, float falloff) {
     return pow(max(dot(ray, direction), 0.0), falloff);
 }
@@ -35,7 +46,7 @@ void fragment() {
     reflections += panel_reflection(reflected, vec3(0.23907, 0.91355, -0.32906), 25.0) * vec3(0.28004, 0.26653, 0.23282);
     reflections += panel_reflection(reflected, vec3(0.73907, 0.10453, -0.66547), 11.0) * vec3(0.14879, 0.14023, 0.12070);
     reflections += panel_reflection(reflected, vec3(-0.64358, 0.50000, 0.57948), 58.0) * vec3(0.15839, 0.19093, 0.26157);
-    vec3 reflected_paint = reflections * (0.78 + 0.22 * grazing);
+    vec3 reflected_paint = reflections * (0.64 + 0.19 * grazing);
     vec3 paint = base + reflected_paint;
     float panel_angle = smoothstep(-0.38, 0.73, normal.y + 0.36 * abs(normal.x));
     float shadow = 1.0 - smoothstep(0.13, 0.37, dot(paint, vec3(0.2126, 0.7152, 0.0722)));
@@ -49,7 +60,9 @@ void fragment() {
         * vec3(0.228, 0.211, 0.178);
     coat += strip_reflection(reflected, normalize(vec3(-0.68, 0.68, 0.27)), vec3(0.0, 0.0, 1.0))
         * vec3(0.087, 0.113, 0.140);
-    paint += coat * mix(0.80, 1.13, grazing);
+    vec3 softbox = texture(studio_reflection, reflection_uv(reflected)).rgb;
+    paint += coat * mix(0.51, 0.77, grazing);
+    paint += softbox * mix(0.273, 0.384, grazing);
     // A smooth shoulder leaves room for bright reflections without a clipped plateau.
     vec3 above_shoulder = max(paint - vec3(0.34), vec3(0.0));
     paint -= above_shoulder * above_shoulder / (above_shoulder + vec3(0.25));

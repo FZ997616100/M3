@@ -51,18 +51,7 @@ extents = Vector3( 0.1113, 0.104716, 0.184272 )
 
 [sub_resource type="Animation" id=8]
 length = 0.8
-tracks/0/type = "value"
-tracks/0/path = NodePath("TerzoWing:rotation_degrees")
-tracks/0/interp = 2
-tracks/0/loop_wrap = true
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/keys = {
-"times": PoolRealArray( 0, 0.8 ),
-"transitions": PoolRealArray( 1, 1 ),
-"update": 0,
-"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, -25 ) ]
-}
+
 [sub_resource type="Animation" id=9]
 length = 0.8
 tracks/0/type = "value"
@@ -76,6 +65,18 @@ tracks/0/keys = {
 "transitions": PoolRealArray( 1, 1 ),
 "update": 0,
 "values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, -50 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("TerzoTrunk:translation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = false
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.075, 0.25, 0.5, 0.8 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector3( -0.5638, 0.849579, 0.00878957 ), Vector3( -0.6288, 0.909579, 0.00878957 ), Vector3( -0.6338, 0.911579, 0.00878957 ), Vector3( -0.6538, 0.924579, 0.00878957 ), Vector3( -0.6688, 0.924579, 0.00878957 ) ]
 }
 [sub_resource type="Animation" id=10]
 length = 1.5
@@ -281,7 +282,7 @@ tracks/0/keys = {
 "times": PoolRealArray( 0, 1.5 ),
 "transitions": PoolRealArray( 1, 1 ),
 "update": 0,
-"values": [ Vector3( -9, 0, 6.5 ), Vector3( 78, 0, 6.5 ) ]
+"values": [ Vector3( -9, 0, 6.5 ), Vector3( 62, 0, 6.5 ) ]
 }
 
 [sub_resource type="QuadMesh" id=21]
@@ -792,6 +793,18 @@ visible = false
 [node name="TerzoWing" parent="." instance=ExtResource( 244 )]
 
 [node name="TerzoTrunk" parent="." instance=ExtResource( 245 )]
+
+[node name="WingHatchMount" type="RemoteTransform" parent="TerzoTrunk"]
+translation = Vector3( -1.5012, 0.236168, -0.00878957 )
+remote_path = NodePath("../../TerzoWing")
+
+[node name="LeftStrutHatchMount" type="RemoteTransform" parent="TerzoTrunk"]
+translation = Vector3( -1.4812, 0.0161676, -0.50878957 )
+remote_path = NodePath("../../AstonVisual/WingStrut_-05")
+
+[node name="RightStrutHatchMount" type="RemoteTransform" parent="TerzoTrunk"]
+translation = Vector3( -1.4812, 0.0161676, 0.49121043 )
+remote_path = NodePath("../../AstonVisual/WingStrut_05")
 
 [node name="HoodAnimation" type="AnimationPlayer" parent="."]
 anims/Main = SubResource( 8 )
