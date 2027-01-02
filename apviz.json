@@ -4,10 +4,10 @@
   {
    "id": "terzo-m3",
    "name": "Lamborghini Terzo Millennio · Model 3",
-   "version": "2.4-m3.3-test15",
+   "version": "2.4-m3.3-test16",
    "author": "SDC PERFORMANCE™ / old-Y 适配",
    "description": "石墨色金属漆、可见座舱和橙色轮圈。大灯、刹车、转向、倒车、剪刀门、后舱和充电盖随状态显示。",
-   "changes": "细化石墨漆的镜面高光和柔光过渡，分别调整玻璃正视透光与斜视反射。已重新渲染环绕图和七种状态图。",
+   "changes": "校正车身挂点的坐标和朝向，使智驾车底光效沿车身纵向对齐。",
    "root": "models/terzo-m3/resources",
    "pictures": "models/terzo-m3/preview",
    "requires": {
@@ -21,8 +21,8 @@
    "files": [
     {
      "path": "Ego/3/Model_3.tscn",
-     "size": 46366,
-     "sha256": "110f58d7ddc18a33e2e5a898c6f63faaf76bf66f2e676c9b15503d010122240e"
+     "size": 46208,
+     "sha256": "d5532458874ec7676749df1e77b144e7d8a099a6db27644c0b87a6320cc1840c"
     },
     {
      "path": "Ego/Terzo/BASE.material",
@@ -366,8 +366,8 @@
     },
     {
      "path": "Ego/Terzo/TerzoBodyMesh.mesh",
-     "size": 447207,
-     "sha256": "67a8200c4f439eed72424a37da20b9956fd1f92a1bcc7a20abdae60ca00455b3"
+     "size": 565442,
+     "sha256": "4658ed639e21ec1e870378a7378e29ed37539c22ae6cd05b1966b7303e6c17cd"
     },
     {
      "path": "Ego/Terzo/TerzoBrake.scn",
@@ -997,7 +997,7 @@
      }
     ]
    },
-   "download_size": 12832682,
+   "download_size": 13050166,
    "shot_titles": {
     "shot_flaps": "后舱",
     "shot_charge": "充电盖"

@@ -429,7 +429,6 @@ reverse_lights_global_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/
 [node name="Body" type="Spatial" parent="."]
 
 [node name="BodyMesh" type="MeshInstance" parent="Body"]
-transform = Transform( -3.236e-08, 0, -0.301631748676, 0, 0.301631748676, 0, 0.301631748676, 0, -3.236e-08, 0.068075962365, 0.489494234324, -0.036632299423 )
 layers = 0
 cast_shadow = 0
 mesh = ExtResource( 246 )
