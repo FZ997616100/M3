@@ -4,10 +4,10 @@
   {
    "id": "terzo-m3",
    "name": "Lamborghini Terzo Millennio · Model 3",
-   "version": "2.4-m3.3-test14",
+   "version": "2.4-m3.3-test15",
    "author": "SDC PERFORMANCE™ / old-Y 适配",
    "description": "石墨色金属漆、可见座舱和橙色轮圈。大灯、刹车、转向、倒车、剪刀门、后舱和充电盖随状态显示。",
-   "changes": "增加大灯、刹车、倒车和转向的地面投光，加强随视角移动的车漆高光，重新渲染 72 张环绕图和七种模式预览。",
+   "changes": "细化石墨漆的镜面高光和柔光过渡，分别调整玻璃正视透光与斜视反射。已重新渲染环绕图和七种状态图。",
    "root": "models/terzo-m3/resources",
    "pictures": "models/terzo-m3/preview",
    "requires": {
@@ -56,8 +56,8 @@
     },
     {
      "path": "Ego/Terzo/Carosserie.material",
-     "size": 527,
-     "sha256": "c8a85192614a4c69420e022a3f592868aa7d68d7694ad8e244181b2235548d4b"
+     "size": 552,
+     "sha256": "84a5feebdf33b9369ff577c12a2d9535874bd7238349cb2ec1d8d4853910d217"
     },
     {
      "path": "Ego/Terzo/ClearcoatPaint.shader",
@@ -340,9 +340,19 @@
      "sha256": "fe6c39217e3b70dbca28745a387eb1d75d5fc011c3226583515bf7ed0ef0cfb0"
     },
     {
+     "path": "Ego/Terzo/ShowroomDirect.res",
+     "size": 1240866,
+     "sha256": "98d3472bc0e3687ec4d170fbf2ff2eafa3ff320364312b540494bd10878a2cea"
+    },
+    {
+     "path": "Ego/Terzo/ShowroomSoft.res",
+     "size": 364684,
+     "sha256": "dd7ba7d8492319f8cebb35a354db78a50615d936f2e8a462502ed7e0d3595086"
+    },
+    {
      "path": "Ego/Terzo/StudioBodyPaint.shader",
-     "size": 4113,
-     "sha256": "68aabbb4ad41993a121a3deab60cb35b93154d6f1e0400943ac128fdd87efb0c"
+     "size": 2651,
+     "sha256": "1905d118b8e3fcdf3317164bfbf6d5e066d1bcfef00979b4def244baea2e0612"
     },
     {
      "path": "Ego/Terzo/StudioCarbon.shader",
@@ -436,8 +446,8 @@
     },
     {
      "path": "Ego/Terzo/TintedGlass.shader",
-     "size": 1343,
-     "sha256": "c4440f9295dbdba620fdcd98bb7e9b56dbe68f97ece1aa7fa78ce77d668bed60"
+     "size": 2066,
+     "sha256": "79343790454c5bedb65efdbccb3ec5823716de893a1598899ad87e84970f40fb"
     },
     {
      "path": "Ego/Terzo/Tire.material",
@@ -456,8 +466,8 @@
     },
     {
      "path": "Ego/Terzo/Vitres.material",
-     "size": 474,
-     "sha256": "9fe71f4e0af55852432d971af5c1c8d4cf5b27efc2461315dfa7d41d4395bcbc"
+     "size": 548,
+     "sha256": "4ef22ce46c9569075fd0acb8dc58edcd9e812ad56bf32d39d5c446c292574134"
     },
     {
      "path": "Ego/Terzo/Volant_003.material",
@@ -583,411 +593,411 @@
     "spin": [
      {
       "path": "models/terzo-m3/preview/spin_00.jpg",
-      "size": 62896,
-      "sha256": "2283693bdaa2214b838699f6dff97cd01cc364803b2ec6b0acba7c7566793077"
+      "size": 67738,
+      "sha256": "d2c204c68570eb8f9c20a6dfb58147ec65709ae2eb76a5bdf9ae6a5b8c5b5b4e"
      },
      {
       "path": "models/terzo-m3/preview/spin_01.jpg",
-      "size": 63873,
-      "sha256": "6718e2f70d7581cd910de488e10a6425ea91bfe2f3c4dcee304f3d8f65e2f3d7"
+      "size": 68980,
+      "sha256": "ce806b0eca8a94d67c83bb8896213b342f37dfb9e986a9b89447436996b835ae"
      },
      {
       "path": "models/terzo-m3/preview/spin_02.jpg",
-      "size": 65273,
-      "sha256": "ff109e524fc7f00e45e03a178d2a414d478f5930469fa6412f7faec4c9aaf32d"
+      "size": 70886,
+      "sha256": "1cb72073086bf17e0c32c48652b054de9537cd0b81bc2e4f4043efbcfffaf465"
      },
      {
       "path": "models/terzo-m3/preview/spin_03.jpg",
-      "size": 65265,
-      "sha256": "a22305b2452c0dfa387b1818701a2f8ace03fb83e95aa9e1b5c8946423b82e28"
+      "size": 71754,
+      "sha256": "8c15fa4fe8f8561baf552be00d74dff2fee48c1b72cbc6587067cabe6a2e114f"
      },
      {
       "path": "models/terzo-m3/preview/spin_04.jpg",
-      "size": 65864,
-      "sha256": "2ac7f1ff9d55a3556048acdf939f73cbbfb52b024e673a02bf77b7de90ae556e"
+      "size": 72226,
+      "sha256": "109f7c077689131912e50b04b078eb43cb1756e218a35dfa4e858071c6767493"
      },
      {
       "path": "models/terzo-m3/preview/spin_05.jpg",
-      "size": 66574,
-      "sha256": "ad832ad5ae9cd10ebfff28e9bdbbe5f8b5c980136e7df3b634fd0a1a3caee1cd"
+      "size": 72412,
+      "sha256": "df115482610910c482027e04bd0f1c3d47bfef967ba6afe79483e11402980a66"
      },
      {
       "path": "models/terzo-m3/preview/spin_06.jpg",
-      "size": 66460,
-      "sha256": "c11a79cad5bb7f8e24be86a7130200d90c11b735544e1b0d45d174d380506dc3"
+      "size": 72470,
+      "sha256": "23654e856280923f16b681333b32de25dfaad078f0c7592f872466bb5ef307d5"
      },
      {
       "path": "models/terzo-m3/preview/spin_07.jpg",
-      "size": 65843,
-      "sha256": "9bac95f00e698daec753550fc39ad8cdf478af52526206bfe8329f7b1ede4016"
+      "size": 71637,
+      "sha256": "a4cb9f444987d249d17b2f5ee3175d618450494af125e3896e642e865d634d61"
      },
      {
       "path": "models/terzo-m3/preview/spin_08.jpg",
-      "size": 65210,
-      "sha256": "0c067a29a5cb8958b9afdfc1b7fcb4a1066b7be7553b1f9545de54d4531808a0"
+      "size": 71086,
+      "sha256": "8c0b8278ec0437460a8acb95d19182b1692b029639105d524b6291aabc59cd10"
      },
      {
       "path": "models/terzo-m3/preview/spin_09.jpg",
-      "size": 64413,
-      "sha256": "3c5565f15bd0cc8b7c3d64f67692952f3977186133b1051f014a6059f6a20578"
+      "size": 69965,
+      "sha256": "a60fcd1c26f7e28c91cdc0920f0088bbfacb87ee1d58cf15e9391d8c0599ada2"
      },
      {
       "path": "models/terzo-m3/preview/spin_10.jpg",
-      "size": 64191,
-      "sha256": "fa89cc5ede023ad9c2838c74255c77f32b29ebcd3d2df3c04c5ac61cea469285"
+      "size": 69529,
+      "sha256": "871982869b1970faa75c30a1802a69c65c658d357a1f2a7923a716512ba266c7"
      },
      {
       "path": "models/terzo-m3/preview/spin_11.jpg",
-      "size": 64028,
-      "sha256": "785e15119e2b0c117eb580c0dfa266c08e57dc6e4f759eb3d77367890a57f356"
+      "size": 69226,
+      "sha256": "fcaf1f69f236cd51a9a61e28544127ad6143024c4b48af08c6194bbbd76fb742"
      },
      {
       "path": "models/terzo-m3/preview/spin_12.jpg",
-      "size": 63413,
-      "sha256": "64da5ea9839e3d88e154a1c31659913f0016bcad4b496abb018c16447f113113"
+      "size": 68185,
+      "sha256": "63f9165324c4199262bd2f423dbe9cab42e2abd59d81a0d6bc55072b70a3f256"
      },
      {
       "path": "models/terzo-m3/preview/spin_13.jpg",
-      "size": 62951,
-      "sha256": "f6c78ad67560c98f548b29123ef7f5a8fbb269b5d8b43abce07c504f6bea6d42"
+      "size": 67313,
+      "sha256": "c0cecd737196a8f648604c718c36b26548965afb8c1f13748bf2fa205f220f94"
      },
      {
       "path": "models/terzo-m3/preview/spin_14.jpg",
-      "size": 61223,
-      "sha256": "f42b330d6577ab319be7dc32b9abaa33bdc50f81ee8ddeb5fedb729791392d9d"
+      "size": 65436,
+      "sha256": "b6974147103960db04fff18aadc45576c3086d73922d04ec5e63183bc7c1e963"
      },
      {
       "path": "models/terzo-m3/preview/spin_15.jpg",
-      "size": 60234,
-      "sha256": "7ced859c9170b532ed8afc961e558541777e097287acd8755e6243f9d04b333f"
+      "size": 64280,
+      "sha256": "db2fb3f9e4caffe4df1ae021ec1a3ca9ba64b7bf605490a2522031909757b4e8"
      },
      {
       "path": "models/terzo-m3/preview/spin_16.jpg",
-      "size": 58614,
-      "sha256": "4aeff0cf5cf4b0fc9e004030f1ada56f595319277a096125f10650a38e3f7e00"
+      "size": 63033,
+      "sha256": "04b4d58816c40c440d940a39d3fabd347b85f6177bba33f419b76810c4bf81db"
      },
      {
       "path": "models/terzo-m3/preview/spin_17.jpg",
-      "size": 56532,
-      "sha256": "b6b7103651596f82fe7c971a23acced9412fef00b7e42df7961b8f5d5cf1d160"
+      "size": 61001,
+      "sha256": "26e0983e421e21757d00f20ab2a39c929d488d6bf681da2484912258f8650e8f"
      },
      {
       "path": "models/terzo-m3/preview/spin_18.jpg",
-      "size": 55072,
-      "sha256": "bc0934df023cbe4957dcdac96bb94cdbd598f5987ce2eb07e3e3ead57967e1bb"
+      "size": 60033,
+      "sha256": "7980d5d2688fb8410b111b38afa43c3402dc7bb866161b36c113b6032867b726"
      },
      {
       "path": "models/terzo-m3/preview/spin_19.jpg",
-      "size": 53544,
-      "sha256": "dcbb44b116789b4e55f305b4be91361749fc52bbdd103978aabf5db9332bbb34"
+      "size": 58177,
+      "sha256": "1c6efa15976fe0fc12d8f4d9681a61352fbf5193c15f62d043ab0574c6277fc5"
      },
      {
       "path": "models/terzo-m3/preview/spin_20.jpg",
-      "size": 52090,
-      "sha256": "76b1b53efd24b3f2c54465561915287aa7fb821606803551c2712edcadef1f2d"
+      "size": 56925,
+      "sha256": "fca7a336a0b93a50220fd60284934f9b3bd444c91fdd08598c7a67f1217a42fd"
      },
      {
       "path": "models/terzo-m3/preview/spin_21.jpg",
-      "size": 50852,
-      "sha256": "8a2eed971c47230f30c2835765a765e25d5b922ae820f260108c7180874f9310"
+      "size": 56185,
+      "sha256": "f937bb88a3ae81f2ef073382c7271b922b5210f9c547b2a31f4b4b7c229f5ec5"
      },
      {
       "path": "models/terzo-m3/preview/spin_22.jpg",
-      "size": 49007,
-      "sha256": "7a0b09275fe6787688a5d1c3f4d70a524cd53c3856bd456caab35441623aa079"
+      "size": 54707,
+      "sha256": "e79405298c6927d470322affb389cf0e2a3d31d1b327544feab1c5dd6ab8acb8"
      },
      {
       "path": "models/terzo-m3/preview/spin_23.jpg",
-      "size": 47320,
-      "sha256": "29baed60b2fb851f345bebb185a89db322f43e79d499900a63aec55c906d232c"
+      "size": 53180,
+      "sha256": "240ebe0b2c75d5b86eba0751e2b5db43580c3f406fc7276db342c233fc16a08a"
      },
      {
       "path": "models/terzo-m3/preview/spin_24.jpg",
-      "size": 44509,
-      "sha256": "8542b3ffb4606c2370b2e69edffc10f6dc7671caf2358a32843a2248d0f58cf6"
+      "size": 50410,
+      "sha256": "7876ffb4b8a871e1b6d72d06f403e5b34afc69cda2e54b826f76aea757109ead"
      },
      {
       "path": "models/terzo-m3/preview/spin_25.jpg",
-      "size": 41104,
-      "sha256": "a900357fe049fc6d67d4c242bcc04fa3b2c5af22027bb15434d64a73bd3bb5a3"
+      "size": 47088,
+      "sha256": "ae46a0d27adb64ea4e2082896b00132b8fca92507dda9e5e7bd06daf35177aa2"
      },
      {
       "path": "models/terzo-m3/preview/spin_26.jpg",
-      "size": 37897,
-      "sha256": "8671f681ef020b7eaf8241b126e0e7d89f1c2f9359176b03c77962a5660c8a4e"
+      "size": 44612,
+      "sha256": "4f552329fa3a50f1622d422c99dc394c4f65ae26133e556c7bb615a1ca51bdce"
      },
      {
       "path": "models/terzo-m3/preview/spin_27.jpg",
-      "size": 36993,
-      "sha256": "eaf2612aedb6c152bedf08a094dee9a9d2076caf14b3ae77cf4e2214ab0738d2"
+      "size": 43997,
+      "sha256": "761107d373348851722d7654b527965368d4c7c933f77614c15722317089b7e1"
      },
      {
       "path": "models/terzo-m3/preview/spin_28.jpg",
-      "size": 36903,
-      "sha256": "81da1d274f4ca8d18ffa6bb24a89c6901cae16b90867f26a5fc1a8e555527033"
+      "size": 44687,
+      "sha256": "77607794cc60775bc9a930b56597e19a829108e419e82cd8a9b9b3a655b7b68a"
      },
      {
       "path": "models/terzo-m3/preview/spin_29.jpg",
-      "size": 38557,
-      "sha256": "9886e9474a05cce9e9fe4ced089d5788d8374b1201fade4c6fcba479978b4c27"
+      "size": 47167,
+      "sha256": "321a359aae4374c87e42ce0fb71e76decc12fff830305f43d9127427af904002"
      },
      {
       "path": "models/terzo-m3/preview/spin_30.jpg",
-      "size": 42834,
-      "sha256": "60325d205ffcd3dc033ea197eb03af128b48951866c3c12930eeafdb4be77576"
+      "size": 51081,
+      "sha256": "beb29d8032d50c1e54c1ba71564f8e8d0212137338fee7d6381537d82558a11f"
      },
      {
       "path": "models/terzo-m3/preview/spin_31.jpg",
-      "size": 46298,
-      "sha256": "ce661da9ecb549aad4d061b2ecf5fd12a1e114583795ed3225849bc8af371fb3"
+      "size": 54753,
+      "sha256": "94b5b89f66c8e593223769adecd2b6202ba942c322228d3632361f1c810ed97c"
      },
      {
       "path": "models/terzo-m3/preview/spin_32.jpg",
-      "size": 49618,
-      "sha256": "ed4a11981b2aae95cb914bd1916d1953adf6761549ec14a19f971ff035843286"
+      "size": 57508,
+      "sha256": "2b17900f025d7d45bc7f25a8364c908c596a39a970f5fca8247a05345c009c0c"
      },
      {
       "path": "models/terzo-m3/preview/spin_33.jpg",
-      "size": 51735,
-      "sha256": "a8a5c5a43175bb12b444530ea695c216796b4870aa0e488e7a7931c7c2a7f4cb"
+      "size": 59566,
+      "sha256": "75eb36f005e668b0f712278987b94c05895bea6f0fbcc6d4057109711812929d"
      },
      {
       "path": "models/terzo-m3/preview/spin_34.jpg",
-      "size": 54111,
-      "sha256": "de3f51217fd22284c93af21ce950bd1a13b66dca151385967422ebf42eb6437d"
+      "size": 60920,
+      "sha256": "920cc78ed07c0e2ff72274e7d7dd1df4c6425284bcfa15fae1ce0623bea3b8d1"
      },
      {
       "path": "models/terzo-m3/preview/spin_35.jpg",
-      "size": 56281,
-      "sha256": "879f79f79d015706e804df3239c6d4bd809eaa6cf4a200c7e5eabfee6e9484a8"
+      "size": 62359,
+      "sha256": "8c39f8489ee8f281db126f1b528d4e2c9300f3b1308eb316ccff042632162979"
      },
      {
       "path": "models/terzo-m3/preview/spin_36.jpg",
-      "size": 58558,
-      "sha256": "9e82021d72d774eef87dc89ce1957bdc25f36ec07a862ccab358dd3b3ccd04d2"
+      "size": 63928,
+      "sha256": "8d67b80de2777061695fefc014d6267ccc22fe5987f77449ade4578772fccd00"
      },
      {
       "path": "models/terzo-m3/preview/spin_37.jpg",
-      "size": 60240,
-      "sha256": "d85e06afb786d05da2e53fdfb00f975e69690f8b61be3ad74119da938b826358"
+      "size": 65621,
+      "sha256": "5fd1908ad45e68bd89b068b771253dcb6dc0fd8352876e0e72317c8e817d52d0"
      },
      {
       "path": "models/terzo-m3/preview/spin_38.jpg",
-      "size": 61125,
-      "sha256": "931b425263548fb3146a8577a0230452f0d2c0347ee585dc489e03bace979ad3"
+      "size": 66107,
+      "sha256": "10730b3a52e466552d1021842a2bf83b01ff4a578855b135169513b12fbd8e67"
      },
      {
       "path": "models/terzo-m3/preview/spin_39.jpg",
-      "size": 62815,
-      "sha256": "2a15ed39bc8db7c47f124df457a986c11de94968a018cd66e9bb52a26d8f322d"
+      "size": 67293,
+      "sha256": "1fc4e91b99dcc509ed9d07bce928cb686fa8de883c91983a6da2f70571267ea5"
      },
      {
       "path": "models/terzo-m3/preview/spin_40.jpg",
-      "size": 62900,
-      "sha256": "5099e134ef4020c5f7ba14ff44ce910dc932c5bed6a3b81007305b7741eec534"
+      "size": 67474,
+      "sha256": "4e3bd18b42558020c7ddfcb0b80e28e17220738ceae8a105e0bb7cf8cf5878d4"
      },
      {
       "path": "models/terzo-m3/preview/spin_41.jpg",
-      "size": 62519,
-      "sha256": "4bdfb607aafd090dd636e682176753c83ea1c0b278e0534b5544bf6d62b0b1f2"
+      "size": 67322,
+      "sha256": "6b07928b791ce17d6b012f6eb73eb746bd49578750c7ded7a44384e7f30569b3"
      },
      {
       "path": "models/terzo-m3/preview/spin_42.jpg",
-      "size": 63282,
-      "sha256": "03760e2183ac5e53f6e3aa8d427051257943132d2ab517b26735bff39521a0d4"
+      "size": 68139,
+      "sha256": "5492c8b03a0771ce03f6674c68112504c3e96c9f45459c18f1c63244f2a24b57"
      },
      {
       "path": "models/terzo-m3/preview/spin_43.jpg",
-      "size": 63806,
-      "sha256": "dac3940713b18f6763e1910860bd6537c4369c21aac69b2dce3269a4232f8abc"
+      "size": 69122,
+      "sha256": "20e4bef3c3a4153f2be3587de3ad59a5fb8df4d8679232d068b812de8dd0e37e"
      },
      {
       "path": "models/terzo-m3/preview/spin_44.jpg",
-      "size": 62687,
-      "sha256": "f4b9a59ff9f9048a0f3cee58c5b576d66f010de3a8fa181f3cf97acb9788bbf2"
+      "size": 68126,
+      "sha256": "3d0d40b40daad89f90c05583891a397c325c9a32a3213600036d1a181a1cf359"
      },
      {
       "path": "models/terzo-m3/preview/spin_45.jpg",
-      "size": 63009,
-      "sha256": "c4de5bf04f9ecf1886bca6e2172d8c5e5d6fe556bcfe22ee96c3b5eaea4a5564"
+      "size": 68392,
+      "sha256": "70042d0cc660001c93dbb39ff2f26667029194c5773ba45cbabfb0a328ea552b"
      },
      {
       "path": "models/terzo-m3/preview/spin_46.jpg",
-      "size": 62521,
-      "sha256": "88cb198c70a9381136737ed6f741e9d6aa5fc1d01c65f1573dc633691d3335bc"
+      "size": 68484,
+      "sha256": "a0a682a53c95bd345acb814cba3a8318dd2b78ad2fbe566d416895b4bb7193bc"
      },
      {
       "path": "models/terzo-m3/preview/spin_47.jpg",
-      "size": 63384,
-      "sha256": "05c41a5241d6b3f2414a459955054e4021a5d658bec5891e8b49232e789012fd"
+      "size": 69284,
+      "sha256": "d043ac92cfc12ccf3f5d55344aadd8ebd232beaada4033ba7125034c2bb5e9f6"
      },
      {
       "path": "models/terzo-m3/preview/spin_48.jpg",
-      "size": 63846,
-      "sha256": "389366a6add3ba5acdf0574c78b81306f89a9c1eab8bfc5fc1a3e06e7850b443"
+      "size": 69676,
+      "sha256": "2d7879fc29548c0af38b24dea307ff2dd188282ea82e80bbc9dba06c6fd6c56e"
      },
      {
       "path": "models/terzo-m3/preview/spin_49.jpg",
-      "size": 63701,
-      "sha256": "0fd42c9f752af690c7cce84edb7ec3d8c9d75b28809db55a6e7b1bf22301f0c1"
+      "size": 70156,
+      "sha256": "fe55229caa745321a09b30de0a162f42744da17385dc26f84d7934bafb9f7b36"
      },
      {
       "path": "models/terzo-m3/preview/spin_50.jpg",
-      "size": 63257,
-      "sha256": "bda1555cd00f919eb7de117fb84ee90b2a4f6240ae531200642187201d7a09ee"
+      "size": 70131,
+      "sha256": "7ce6029b16cb3b0fb8ee2031044be52fa3605ec41e97a227d17e128c1212812d"
      },
      {
       "path": "models/terzo-m3/preview/spin_51.jpg",
-      "size": 62632,
-      "sha256": "14ad7f3ad0092791cbb1d64281069d02d1b7d547d6a5d14f80241f01817864fd"
+      "size": 70033,
+      "sha256": "dc6309f75397deeb54c6386bfe18c06342f735a9cf73d313fc6f0accd80efc01"
      },
      {
       "path": "models/terzo-m3/preview/spin_52.jpg",
-      "size": 62749,
-      "sha256": "f9f5b73190c70bfa7b489b97af98cbc71479d2847188659867b24f6de8bc113e"
+      "size": 69884,
+      "sha256": "7c56bea31b012543e318a462f86ca815645236138252caacac7d70c8722bbb6d"
      },
      {
       "path": "models/terzo-m3/preview/spin_53.jpg",
-      "size": 62366,
-      "sha256": "17946d4bed43ce1d31010d3b3b8927b7dcb0a95d3959e92a437ea91c312f8ff1"
+      "size": 68901,
+      "sha256": "b37cb48d993b7b7cc4881918277ad112d227b95301c9183cbb5d3607debbc556"
      },
      {
       "path": "models/terzo-m3/preview/spin_54.jpg",
-      "size": 60627,
-      "sha256": "407d5b6be604264e5b0951f681f95b74a2112e74d554e3bc7d9b2fbbd1f6498e"
+      "size": 66937,
+      "sha256": "79e16b3225cbb28ecaa4cfa6479fc7b9da85c69f01503b464fda852dff378e95"
      },
      {
       "path": "models/terzo-m3/preview/spin_55.jpg",
-      "size": 59609,
-      "sha256": "a1c9397efa1ec26360825a62451f93026bdaabc5cd704389fa5b510c9bc964de"
+      "size": 66156,
+      "sha256": "8e163af96ac3f2c27bbf1e2c5ed411d8c4dce748466e4ec53f4cbbd66b652804"
      },
      {
       "path": "models/terzo-m3/preview/spin_56.jpg",
-      "size": 58632,
-      "sha256": "b61595734c0f04e0865616dda82bcb219c992a8272316ac01df1ce0f9b686c38"
+      "size": 64987,
+      "sha256": "3a37b1b5bb23599e7d4d80aa4c816d2beddd3a8cf997c25a5541b434017ad9b1"
      },
      {
       "path": "models/terzo-m3/preview/spin_57.jpg",
-      "size": 57573,
-      "sha256": "3742823338dfe92a63dbfc6e691b9972b152016431df4c62fca346999629d18e"
+      "size": 63376,
+      "sha256": "7a3ae695d0527cf0b7f211ba8cddf5ed544629bf7a5230f687479627e4989b02"
      },
      {
       "path": "models/terzo-m3/preview/spin_58.jpg",
-      "size": 54376,
-      "sha256": "ccff6182aa05415337564b97bc8f7cd776e2022a1bbb589217567609abbf1e16"
+      "size": 60510,
+      "sha256": "303fe1849aafc17f79ead0789b11100f1c39ff17edc8ccd637fbc4559d16694e"
      },
      {
       "path": "models/terzo-m3/preview/spin_59.jpg",
-      "size": 51964,
-      "sha256": "16ff5d7b0923b721984609f4a48d1e128a01a61f11cfce525fdae990f3cec6f8"
+      "size": 58002,
+      "sha256": "4781d5f18aadd508431a0dacf0a7548a5f466ea7cca739a08d0421bdb7096bfa"
      },
      {
       "path": "models/terzo-m3/preview/spin_60.jpg",
-      "size": 49169,
-      "sha256": "f8218e99356249b170e165c0d489ca2582aa14e363ac33cc4e40102d3e41ef98"
+      "size": 54685,
+      "sha256": "5bf681e17236f7bd5e14dcc92103799a63828afe536294467a6b8897f8b317ac"
      },
      {
       "path": "models/terzo-m3/preview/spin_61.jpg",
-      "size": 46315,
-      "sha256": "f076e139ebde49ea908c0c686787dcc208e0574c2d0fbdcbdb3abdc479e01edb"
+      "size": 50851,
+      "sha256": "aa80a7c59e8fcee05c996eed18babf35e3584a274ed7c99d872db7c85809c763"
      },
      {
       "path": "models/terzo-m3/preview/spin_62.jpg",
-      "size": 43724,
-      "sha256": "77e098b8fceb2baebfabd2ad38f608bb977499dab21b96a8c6d868cb2d0cc667"
+      "size": 47557,
+      "sha256": "ae6941b8c0b84c1c29bec86af411a6a913131a14b8c2031919c6ea455efd13a3"
      },
      {
       "path": "models/terzo-m3/preview/spin_63.jpg",
-      "size": 42868,
-      "sha256": "ec57ca1fab3d5c89e8de93a8836f67020a62687fbb0cdc593b7bc1306762e3ce"
+      "size": 46786,
+      "sha256": "bfef032f426bab08cddc0bb5a31e853a0a035d429bb0cacbfc8ad95486385dec"
      },
      {
       "path": "models/terzo-m3/preview/spin_64.jpg",
-      "size": 42754,
-      "sha256": "a04d33b40b709cf8f554a82d4075dad9aa6bd2b3963208a5f4065fc8f3e33971"
+      "size": 46849,
+      "sha256": "3eb8cb8dc159c176545d0cea0946e483419a74543238059fe55e723f995def47"
      },
      {
       "path": "models/terzo-m3/preview/spin_65.jpg",
-      "size": 44007,
-      "sha256": "778bbcab212917cbe640c90f44acc4903857c6f929b3e742501f8fbf50e61174"
+      "size": 48268,
+      "sha256": "457eb2683cdd635e32a2abae60ae96fb51b8d77d30c16b518df5c57fda9a5f27"
      },
      {
       "path": "models/terzo-m3/preview/spin_66.jpg",
-      "size": 46821,
-      "sha256": "c320364e312725231060041b37b4f7b01bfc8f40171d504976a61cfd9ac21808"
+      "size": 51172,
+      "sha256": "4c494f209d8a44ad26cdeb047274e0a6bb7cb3260b7c52fa0dc2ad9ac4dad25e"
      },
      {
       "path": "models/terzo-m3/preview/spin_67.jpg",
-      "size": 50685,
-      "sha256": "948c9f8676f6a92a9d68333768cae93f7c5cf30e284e8786c1a1bd603d6e87fd"
+      "size": 55104,
+      "sha256": "0b5e91b975cae95c4d1454b1f513104241d2528b9c13f0c45db1a8e3b354421a"
      },
      {
       "path": "models/terzo-m3/preview/spin_68.jpg",
-      "size": 53821,
-      "sha256": "b9331b79de5793176fbceff21347ee84331cb11c360fd10939a229874d85ef12"
+      "size": 57388,
+      "sha256": "02a2a47a83636439ce09236a772211a0a06421a68369ed2235a0cbcbf918a540"
      },
      {
       "path": "models/terzo-m3/preview/spin_69.jpg",
-      "size": 57084,
-      "sha256": "bca40a5066bde5aa3d951c5fc3e547bf94491bf2034d3ff72a7a081404b79e32"
+      "size": 60177,
+      "sha256": "9010663547c85bffc16a4a1ee5b5cd708c13d666688198533c64f559bcfd29ac"
      },
      {
       "path": "models/terzo-m3/preview/spin_70.jpg",
-      "size": 60055,
-      "sha256": "01383f383ef0b77b33e1b3eb1a482e7b39e3c52e90183344504fa9b0f328832c"
+      "size": 63193,
+      "sha256": "b7766760fbd099ebaf6bf9f2b2a8d3759c9aa724af0e7918a6a7b28fc23b4936"
      },
      {
       "path": "models/terzo-m3/preview/spin_71.jpg",
-      "size": 61599,
-      "sha256": "5b6041b53a74dadc8e7534670dddd6b9cee453454ceb9160f92ecafa37a9f302"
+      "size": 65484,
+      "sha256": "4b4be5f462452d9dc6c7378cd7cf4a356b7cbc1a32508f6442abb949b431cb68"
      }
     ],
     "shots": [
      {
       "title": "大灯",
       "path": "models/terzo-m3/preview/shot_lights.jpg",
-      "size": 54004,
-      "sha256": "ae78f24d9dfeaee779d263f756e87cfc6b4f8d9150fbb3a61c7f2832b0e84897"
+      "size": 57097,
+      "sha256": "7656c2e9eea070740cdfc5a4977e738dabff46f415e40d2ea548df99efd6ffff"
      },
      {
       "title": "刹车",
       "path": "models/terzo-m3/preview/shot_brake.jpg",
-      "size": 44263,
-      "sha256": "28c03b60a2946d776fdb62769e9351a0525316c8dcca8a3d37adeba49cbd9479"
+      "size": 52891,
+      "sha256": "d081d39c1b575e27b518953bae0e571305c0936a678ebac2a5f5f56388713b88"
      },
      {
       "title": "转向",
       "path": "models/terzo-m3/preview/shot_turn.jpg",
-      "size": 52610,
-      "sha256": "55f12c93c480c23401894cd63e425b5e4f041cc835e3c64213adca0a5e6b75cf"
+      "size": 60314,
+      "sha256": "d1b0385f95fdcf9e75ed4c8ca652c3f076be887f231bebd94d06f2bc9924f15d"
      },
      {
       "title": "倒车",
       "path": "models/terzo-m3/preview/shot_reverse.jpg",
-      "size": 40476,
-      "sha256": "251b40b9e748c634cbf88536f6dd97dfefec8f939e41b140c3e1b2e4077711d5"
+      "size": 48954,
+      "sha256": "ce6fce6002f967730ded96224b36eddd1741e469766a769abfad020f8e0895c9"
      },
      {
       "title": "车门",
       "path": "models/terzo-m3/preview/shot_doors.jpg",
-      "size": 57827,
-      "sha256": "0a70ab9d5fefbc347354696f0cad21008594444a6dd33ff254dbb5ea3f93ee04"
+      "size": 64936,
+      "sha256": "1e82be803b5523d071a65f5d3366fdf08bd5ac296da23e9df51bff15c7a90853"
      },
      {
       "title": "后舱",
       "path": "models/terzo-m3/preview/shot_flaps.jpg",
-      "size": 51265,
-      "sha256": "3913dc1563af1be3682cd15fd657541a84459bcad00dc3bdd99e1ab033dc6829"
+      "size": 56697,
+      "sha256": "b9682ebc0af957ca2c8ed33307d7ffd23509690dbf128abaaf195625d9e3d1a0"
      },
      {
       "title": "充电盖",
       "path": "models/terzo-m3/preview/shot_charge.jpg",
-      "size": 88459,
-      "sha256": "36d5a65fd364c1a909fae6410cd9e85c19991bcabc6fc26b27527bf2cc218c98"
+      "size": 97878,
+      "sha256": "331984903678b556b929079e3bb9485e918bbec97db8e458e1a71e1c705c7484"
      }
     ]
    },
-   "download_size": 10880201,
+   "download_size": 12832682,
    "shot_titles": {
     "shot_flaps": "后舱",
     "shot_charge": "充电盖"
